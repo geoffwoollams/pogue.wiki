@@ -25,6 +25,21 @@ Press **Enter** at each question to keep what setup suggests (hard disk, `C:\WIN
 
 As 2.03, but when it asks which computer you have, press **Down** once to choose **COMPAQ 80386-Based Personal Computers and compatibles**, then **Enter**. Accept updating AUTOEXEC.BAT, skip the printer (**C**) and Memset (**C**).
 
+**Windows/386 in its 386 mode**
+
+Windows/386 starts in real mode, like Windows 2. Its 386 mode, with more memory and DOS programs in windows of their own, needs a real MS-DOS underneath: MS-DOS 3.1 to 4.01, which Pogue doesn't include. If you have an MS-DOS boot floppy image:
+
+1. Open Windows/386's **Options** and tick **Run in 386 mode**.
+2. Choose the floppy image: the first, bootable disk of the set (for MS-DOS 4.01, its Setup or Installation disk). Pogue keeps its own copy.
+
+Tested with MS-DOS 3.30, 3.31, 4.01 and 4.01a. MS-DOS 5 and later are refused: Windows/386 itself won't start on them.
+
+Each start, Pogue makes a hard disk from Windows/386's C: folder with that MS-DOS on it, and when Windows ends it copies what changed back into the folder (after a crash, at the next start). To use the mouse, click in the window; **Ctrl+F10** lets it go again.
+
+- Edits to AUTOEXEC.BAT and CONFIG.SYS made inside Windows/386 aren't kept: change those files in the C: folder instead.
+- Files with long names in the C: folder stay out of the disk.
+- Close DOS windows before you press **Stop**: while one is in front, Stop's keys go to the DOS program.
+
 ## Using it
 
 - Click in the window to use the mouse; **Ctrl+F10** lets it go. These Windows only know a serial mouse, which moves while DOSBox-X holds the pointer.
@@ -32,5 +47,4 @@ As 2.03, but when it asks which computer you have, press **Down** once to choose
 
 ## Known limits
 
-- **Windows/386 runs in real mode** (as Windows 2), not in its 386 mode. Its 386 mode needs a real MS-DOS 3.3 or 4.0 underneath: it looks for MS-DOS's own code in memory, which DOSBox-X's DOS doesn't have.
 - In Windows 1, the first keys typed right after a dialog opens can be lost: wait a moment before typing.
