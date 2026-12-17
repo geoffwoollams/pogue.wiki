@@ -18,6 +18,7 @@
 - [Windows 95](Windows-95)
 - [Windows 98](Windows-98)
 - [Windows ME](Windows-ME)
+- [Windows NT](Windows-NT)
 
 **Moving games around**
 - [Standalone games and .pogue files](Standalone-games-and-pogue-files)
