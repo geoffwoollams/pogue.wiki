@@ -1,12 +1,12 @@
 # Windows 95
 
-Tested with the first release (4.00.950) and OSR2.5.
+Tested with the first release (4.00.950, retail and OEM CDs), OSR2 (a German CD) and OSR2.5.
 
 ## Installing
 
-Add the CD image (`.iso` or `.cue`) or a copy of the CD's folder (see [Old Windows](Old-Windows)). The install dialog asks for **Your name** and, for the first release, its **Product key** (the CD key, `XXX-XXXXXXX`, or an OEM key). OSR2 and OSR2.5 install without one, so the dialog doesn't ask.
+Add the CD image (`.iso` or `.cue`) or a copy of the CD's folder (see [Old Windows](Old-Windows)). The install dialog asks for **Your name**. No Windows 95 needs a product key to install, so the dialog doesn't ask for one.
 
-When you start it, Pogue makes a hard disk (FAT32 for OSR2 and later, FAT16 for the first release), copies the CD's setup files onto it and runs setup with an answer file. Setup runs with no questions: no licence screen, network, printer or time zone. It restarts once or twice by itself and takes about 4 to 9 minutes.
+When you start it, Pogue makes a hard disk (FAT32 for OSR2 and later, FAT16 for the first release), copies the CD's setup files onto it and runs setup with an answer file. Setup runs with no questions: no licence screen, network, printer or time zone. It restarts once or twice by itself and takes about 4 to 9 minutes. CDs in other languages work the same way.
 
 ## What you get
 

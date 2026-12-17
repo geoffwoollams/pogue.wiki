@@ -6,8 +6,8 @@ Windows 1.0 to ME are supported. Each family has its own page with what setup as
 
 - [Windows 1 and 2](Windows-1-and-2): 1.01, 1.04, 2.03 and Windows/386 2.1
 - [Windows 3](Windows-3): 3.0, 3.0a, 3.1 (English and German) and Windows for Workgroups 3.11
-- [Windows 95](Windows-95): the first release and OSR2.5
-- [Windows 98](Windows-98): Second Edition
+- [Windows 95](Windows-95): the first release, OSR2 and OSR2.5
+- [Windows 98](Windows-98): first edition and Second Edition
 - [Windows ME](Windows-ME)
 
 ## Adding one
