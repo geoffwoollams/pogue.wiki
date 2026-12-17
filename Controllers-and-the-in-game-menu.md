@@ -1,0 +1,94 @@
+# Controllers and the in-game menu
+
+Xbox, PlayStation and Switch controllers work everywhere in Pogue and in every kind of game it runs: Store and phone games, Windows games, Windows 3.x and DOS games, even file dialogs.
+
+## Pogue with a controller (or a keyboard)
+
+Everything in Pogue works without a mouse.
+
+| Controller | Keyboard | What it does |
+|---|---|---|
+| D-pad or left stick | Arrow keys, Page Up/Down, Home, End | Move through the library |
+| A | Enter | Play the selected game; choose |
+| B | Escape | Go back, close a window |
+| X, Y or Start | Space or Shift+F10 | Open the game menu: everything for this game |
+| Select | F11 | Switch fullscreen |
+| Shoulder buttons or triggers | Ctrl with − and + (or the mouse wheel) | Smaller or larger cards; Ctrl+0 for the usual size |
+| | Typing, or Ctrl+F | Search |
+| | Ctrl+B | Hide or show the sidebar |
+
+In **Settings**, the shoulder buttons (or **Ctrl+Tab**) move to another section.
+
+Pogue only reads the controller while its window is in front, so it doesn't react to what you press in a game.
+
+## The in-game menu
+
+Press **View** and **B** together on a controller (**Create** and **○** on PlayStation, **−** and **A** on Switch), or **Shift+Esc** on the keyboard. A menu slides in over the game, with the time, the battery on a laptop or Steam Deck, and the game's picture and name. The game never sees that B.
+
+It works in every game wine-pogue runs, whether you started it from Pogue, a menu launcher, Steam (Gaming Mode included), Lutris or Heroic.
+
+Move with the D-pad or stick and choose with **A**. **B**, **Esc** or **Start** goes back to the game.
+
+- **Resume**: back to the game.
+- **Keyboard**: an on-screen keyboard for typing into the game with a controller. D-pad or stick to move, **A** types a key, **X** deletes, **Y** is a space, **Start** is done. In a game the menu pauses, your text is typed in when the menu closes; in a game that keeps running behind the menu (Minecraft), it's typed as you go, so a chat line appears as you write it.
+- **Pause Game**: **On** pauses the game behind the menu, **Off** leaves it running (for online and LAN games). It changes at once and is remembered for that game. Minecraft is set to Off from the start.
+- **Save State** and **Load State** (DOS games only): four slots per game. See [DOS games](DOS-games).
+- **Volume**: the game's own volume, in 10% steps with left and right, or **Louder**, **Quieter** and **Mute**. Remembered for its next start.
+- **Screenshot**: a PNG of the game, without the menu, saved in `~/Pictures/Screenshots` (your desktop's Pictures folder).
+- **Achievements**: in games signed in to Xbox Live, with your gamertag and picture at the top.
+- **Quit Game**: closes the game. It asks first.
+
+While the menu is open, Store and phone apps are suspended the way Windows does it (so they save first), DOS games pause in DOSBox-X, and other games are frozen, unless **Pause Game** is Off.
+
+A controller that disconnects in the middle of a game opens the menu, with the game paused.
+
+### Achievements
+
+When a game unlocks an Xbox Live achievement, a small notice shows at the top of the screen for a few seconds, without pausing the game. For now it shows the achievement's number; the names and pictures live on Xbox Live's servers. Everything the game reports is kept, so they can be filled in later.
+
+Your gamertag and picture are set in **Settings**, **Xbox Live**. Games see you signed in as that player, and nothing reaches Microsoft.
+
+## Closing a game without a controller
+
+Many Store games have no Exit in their menus. Besides the in-game menu's **Quit Game**:
+
+- **Move the mouse to the very top of the screen** (or of the game's window). A title bar slides down with minimise, full screen and close (**✕**) buttons. On a touch screen, swipe down from the top.
+- In Pogue, a running game's **Play** button becomes **Stop**. A game that hasn't closed after 10 seconds is ended.
+- **Focus**, beside **Stop**, brings a running game back to the front.
+
+## Controllers in DOS and Windows 3.x games
+
+Games from before controllers know only the keyboard (and in Windows 3.x the mouse), so the controller presses their keys. By default:
+
+| Controller | DOS game | Windows 3.x program |
+|---|---|---|
+| D-pad and left stick | Arrow keys | Arrow keys |
+| A | Enter | Enter |
+| B | Alt | Alt |
+| X | Space | Space |
+| Y | Ctrl | Ctrl |
+| Start | Esc | Esc |
+| View | Tab | Tab |
+| LB / RB | Shift / F1 | Shift / F1 |
+| LT / RT | Page Up / Page Down | Right click / left click |
+| Right stick | | Moves the mouse |
+| Left / right stick click | Y / N | Y / N |
+
+Two handy extras:
+
+- Many old games open with a question: "1 for VGA, 2 for EGA", the sound card, Y or N. Hold **View** and press the D-pad's up, right, down or left for **1**, **2**, **3** or **4**; the stick clicks answer **Y** and **N**.
+- A DOS game that reads a joystick gets the controller as its joystick, and the buttons it uses stop pressing their keys.
+
+### Changing a game's layout
+
+Select the game and open **Controller** in its sidebar. Each button, trigger, stick click, the D-pad and both sticks can be set:
+
+- a button presses any key, a mouse button (in Windows 3.x programs) or nothing;
+- its **+** adds another key pressed at the same time, such as Ctrl+Alt, or Enter and Alt for a button that works the menus and the game alike;
+- the D-pad and sticks can be the arrow keys, W A S D, the mouse (Windows 3.x) or nothing.
+
+Each choice shows the default beside it. **Keys only, no joystick** stops the game seeing a joystick at all, for games that read the joystick while you'd rather play with keys. **Reset to defaults** puts everything back. Games in the known games list may come with a layout of their own already.
+
+## Phone games and tilting
+
+Windows Phone games can be played with a mouse, touch or a controller. The mouse wheel and a controller's triggers pinch. A controller with a gyro (DualSense, DualShock 4, Switch Pro, Joy-Con) becomes the phone's motion sensor in games you steer by tilting.
