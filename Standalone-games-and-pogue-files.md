@@ -64,7 +64,7 @@ When it's done, Pogue says **Exported to …: start it with start.sh, options ar
 - `prefix/`: a Wine prefix with only this game in it: its files, the frameworks it uses, its saves and settings.
 - `wine-pogue/`: the runner the game uses, with its licences.
 
-It holds nothing about your computer: your Documents and the like are empty folders, the Windows user is called `player` whoever runs it, and your home folder's paths and computer name are taken out. A game set to the standard or 64-bit only runner carries no Wine Gecko, and a game with no 32-bit programs leaves out Wine's 32-bit side (about 1.5 GB).
+It holds nothing about your computer: your Documents and the like are empty folders, the Windows user is called `player` whoever runs it, and your home folder's paths and computer name are taken out. A game with no 32-bit programs leaves out Wine's 32-bit side (about 1.5 GB).
 
 ### Playing it on the other computer
 

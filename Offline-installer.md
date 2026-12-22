@@ -11,8 +11,8 @@ It's made with a script from Pogue's source, so this is one of the few things th
 `PogueOffline.sh` is one file holding, each checked against its SHA-256:
 
 - **Pogue**: the latest release.
-- **wine-pogue's runner with web views** (`wine-pogue-runner-gecko`, the latest release). It's the standard runner plus Wine Gecko, so it runs everything the other two do.
-- **Everything wine-pogue downloads**: the Microsoft frameworks Store apps use (VC++ runtimes, .NET Native, WinUI, the Windows App Runtime), the .NET runtime, the Windows 3.x runtimes, DOSBox-X, OpenH264 and the rest of wine-pogue's downloads.
+- **wine-pogue's runner** (`wine-pogue-runner`, the latest release), for x86-64 computers. It has everything in it, Electron for the web pages in games included.
+- **Everything wine-pogue downloads**: the Microsoft frameworks Store apps use (VC++ runtimes, .NET Native, WinUI, the Windows App Runtime), the .NET runtime, the Windows 3.x runtimes, DOSBox-X, OpenH264, a newer Electron than the runner's when there is one, and the rest of wine-pogue's downloads.
 - **The known games list** and every picture in it.
 - **The font for Chinese, Japanese and Korean**, in case you use Pogue in one of those [languages](Languages).
 
@@ -36,7 +36,7 @@ You need, on a computer with internet: `git`, `curl`, `python3`, `xz`, `tar` and
 
 It downloads what it needs, keeps the downloads in `dist/offline-cache/` so running it again later only fetches what changed, and writes the installer to **`dist/offline/PogueOffline.sh`**. Each run replaces the previous installer, so only the newest is kept.
 
-`scripts/make-offline.sh --help` lists its options: `--pogue FILE` and `--runner FILE` put a Pogue build or a gecko runner archive of your own in instead of the published ones.
+`scripts/make-offline.sh --help` lists its options: `--pogue FILE` and `--runner FILE` put a Pogue build or a runner archive of your own in instead of the published ones.
 
 ## Installing from it
 
@@ -61,4 +61,4 @@ The other computer needs `python3`, `xz`, `tar`, `sha256sum`, `awk` and `sort`, 
 
 ## Updating an existing install
 
-Running a newer `PogueOffline.sh` on a computer that already has Pogue brings it up to date: a newer Pogue replaces the old one, the new runner is installed, and an older standard or 64-bit only runner is removed so games start on the new one. It never installs an older Pogue or wine-pogue than the one already there.
+Running a newer `PogueOffline.sh` on a computer that already has Pogue brings it up to date: a newer Pogue replaces the old one, the new runner is installed, and the runners of older versions are removed so games start on the new one. It never installs an older Pogue or wine-pogue than the one already there.

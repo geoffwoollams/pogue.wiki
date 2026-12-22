@@ -65,8 +65,8 @@ To turn them off, untick **Send analytics each time Pogue opens**.
 
 | What happens | Try |
 |---|---|
-| Web pages inside a game (ads, news, sign-in or help pages) are blank | Give it the runner with web views: its **Options**, **Runner:**, **With web views (Wine Gecko)** (Pogue downloads it). |
-| "… is a 32-bit game and the 64-bit-only runner can't run it", or a DOS or Windows 3.x game won't start | Use the standard runner: **Settings**, **Runner**, **Standard** (**Download** it first if needed). |
+| Web pages inside a game (ads, news, sign-in or help pages) are blank | Update wine-pogue: **Settings**, **Updates**, **Check for updates**. Its older runners showed web pages only with the web views one chosen. Ads also stay empty while the game's **Block ads** option is on. |
+| "… is a 32-bit game and the 64-bit-only runner can't run it" | You still have the 64-bit only runner of an older version. Update wine-pogue: **Settings**, **Updates**, **Check for updates**. |
 | No game opens a window; Pogue says "There's no X11 display" | Install Xwayland (the `xwayland` or `xorg-xwayland` package), or turn it on in your desktop's settings, then restart Pogue. |
 | An old Windows game says it needs Windows 95 (or another version) | Its options, **Windows version:**. |
 | A Windows 95-era game has wrong colours, or its pointer leaves trails | Tick **256-colour screen** in its options. |

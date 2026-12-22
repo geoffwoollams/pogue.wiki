@@ -51,23 +51,15 @@ Click **Start**. Everything here can be changed later in **Settings**.
 
 ### First setup
 
-Once wine-pogue is in place, Pogue prepares everything games need, in the background: its Wine prefixes, the Microsoft frameworks Store apps use, the Windows 3.x runtimes, wine-pogue's DOSBox-X for DOS games, and a few other pieces. Each download is checked before it's used. You can add games meanwhile; they start once setup has finished.
+Once wine-pogue is in place, Pogue prepares everything games need, in the background: its Wine prefixes, the Microsoft frameworks Store apps use, the Windows 3.x runtimes, wine-pogue's DOSBox-X for DOS games, a newer Electron when there is one (it shows the web pages in games), and a few other pieces. Each download is checked before it's used. You can add games meanwhile; they start once setup has finished.
 
-## The runners
+## The runner
 
-A runner is the copy of wine-pogue that games run on. There are three, and you pick in **Settings**, **Runner**:
+A runner is the copy of wine-pogue that games run on. There is one, `wine-pogue-runner` (about 250 MB to download), and Pogue downloads and updates it for you. It runs 64-bit, 32-bit and ARM games, DOS and Windows 3.x games, and shows the web pages some games have inside them (news, sign-in and help pages, some casual games' ads) with Electron, which has the same engine as Chrome.
 
-| In Settings | Download | For |
-|---|---|---|
-| **Standard** | `wine-pogue-runner` | 64-bit and 32-bit games. In-game web pages (web views, some casual games' ads) stay empty. The usual choice, and the one a new install downloads. |
-| **With web views (Wine Gecko)** | `wine-pogue-runner-gecko` | The standard runner plus Wine Gecko, for games that show web pages inside them. About 210 MB more. |
-| **64-bit only** | `wine-pogue-runner-64only` | 64-bit games only, without web views. The smallest. It can't run 32-bit, DOS or Windows 3.x games. |
+Pogue 0.8 and older had three runners: **Standard**, **With web views (Wine Gecko)** and **64-bit only**. If you have one of those, your games keep running on it until wine-pogue is next updated. Then they all move to the new one and the old ones are removed. Games, saves and settings stay as they are.
 
-- The one ticked is the default. **Download** fetches another; **Remove** deletes one you don't use (games set to it go back to the default).
-- Each game can use a different runner: its **Options** in the sidebar, **Runner:**.
-- When you add a game that shows web pages, Pogue offers the runner with web views once (**Web views for …?**), and can download it and set it for that game.
-
-If you build wine-pogue yourself, **Settings**, **Runner**, **A folder of my own …** points every game at your own copy. Pogue never updates that one.
+If you build wine-pogue yourself, start Pogue with `WINE_UWP_DIR` set to your copy's folder, or set `custom_runtime` to it in `~/.config/pogue/settings.json`. Every game then runs on your own copy, which Pogue never updates. **Settings**, **Updates** shows when one is in use.
 
 ## Updates
 

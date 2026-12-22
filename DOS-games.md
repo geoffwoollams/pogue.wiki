@@ -7,8 +7,6 @@ DOS games run in wine-pogue's own build of DOSBox-X, which Pogue downloads at it
 - a speed suited to the year the game came out,
 - IPX network play, over your LAN or the internet.
 
-DOS games need the standard runner or the one with web views (not **64-bit only**). See [Getting started](Getting-started#the-runners).
-
 ## Adding a DOS game
 
 Drop the game's `.exe` (or `.com`) on Pogue's window, or use **+ Install**, **A Windows game: its program (.exe)…**. Pogue sees it's a DOS game and names it after its program, or, if it's in the known games list, gives it its proper name, icon and the settings it plays best with.

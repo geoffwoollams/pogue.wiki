@@ -10,7 +10,7 @@ Download it from the [releases](https://github.com/geoffwoollams/pogue/releases)
 
 ## Start here
 
-- [Getting started](Getting-started): download, first start, runners, updates, Steam Deck
+- [Getting started](Getting-started): download, first start, the runner, updates, Steam Deck
 - [Adding games](Adding-games): Store apps, installers, discs, DOS and Windows 3.x games, other launchers
 - [FAQ](FAQ)
 

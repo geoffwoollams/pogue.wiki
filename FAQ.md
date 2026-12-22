@@ -40,7 +40,7 @@ Yes. wine-pogue's runners are ordinary Wine runners; its [README](https://github
 
 ### Which runner should I pick?
 
-The **Standard** one, unless a game shows web pages inside it: then **With web views (Wine Gecko)**. **64-bit only** is the smallest, but can't run 32-bit, DOS or Windows 3.x games. Pogue offers the web views runner by itself when a game needs it. See [Getting started](Getting-started#the-runners).
+There's only one: Pogue downloads it and keeps it up to date. It runs Store, Windows, Windows Phone, Windows 3.x and DOS games, and shows the web pages some of them have inside. Earlier versions had three to choose from; see [Getting started](Getting-started#the-runner).
 
 ### How do I quit a game that has no Quit?
 

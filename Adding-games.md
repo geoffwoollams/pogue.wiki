@@ -77,7 +77,7 @@ Drop a disc image: `.iso`, `.cue`/`.bin`, `.mdf`/`.mds`, `.ccd`/`.img`, `.nrg` o
 
 ## DOS games
 
-Drop the game's program (`.exe`, or a DOS `.com`) on the window, as for any Windows game. Pogue recognises it as a DOS game, names it, and runs it in wine-pogue's own DOSBox-X: full screen, a CRT-style picture, sound and music, at a speed suited to the game's year. DOS games need the standard runner or the one with web views, not the 64-bit only one.
+Drop the game's program (`.exe`, or a DOS `.com`) on the window, as for any Windows game. Pogue recognises it as a DOS game, names it, and runs it in wine-pogue's own DOSBox-X: full screen, a CRT-style picture, sound and music, at a speed suited to the game's year.
 
 Each DOS game has **DOS settings** and **Controller** sections in its sidebar. All about them: [DOS games](DOS-games).
 
@@ -87,7 +87,7 @@ If the game came on a CD, choose its image under **CD image:** in its options: D
 
 Drop the program's `.exe`. Pogue names it from the name the program gives itself (Ski Free, Chip's Challenge, Kye ...), takes its icon, and runs it full screen and scaled up sharp on the 256-colour display it was made for, with MIDI music.
 
-Windows 3.x games and DOS games share one prefix, `~/.local/share/pogue/prefixes/retro`: one C: drive, as they were made for. Their sidebar has a **Controller** section, and their options **Start in a window**, **Keep its original size when enlarged** and **Scale in full screen:**. Like DOS games, they need a runner with 32-bit support.
+Windows 3.x games and DOS games share one prefix, `~/.local/share/pogue/prefixes/retro`: one C: drive, as they were made for. Their sidebar has a **Controller** section, and their options **Start in a window**, **Keep its original size when enlarged** and **Scale in full screen:**.
 
 ## Whole Windows installs (3.x to ME)
 
