@@ -46,7 +46,7 @@ A controller that disconnects in the middle of a game opens the menu, with the g
 
 When a game unlocks an Xbox Live achievement, a small notice shows at the top of the screen for a few seconds, without pausing the game. For now it shows the achievement's number; the names and pictures live on Xbox Live's servers. Everything the game reports is kept, so they can be filled in later.
 
-Your gamertag and picture are set in **Settings**, **Xbox Live**. Games see you signed in as that player, and nothing reaches Microsoft.
+Your gamertag, picture and Minecraft skin are set in **Settings**, **Player profile**. Games see you signed in as that player, and nothing reaches Microsoft.
 
 ## Closing a game without a controller
 

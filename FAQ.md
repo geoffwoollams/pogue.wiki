@@ -20,7 +20,7 @@ Encrypted Store downloads (`.eappx`, `.emsix`) can't be used.
 
 ### Does a Store game need the Microsoft Store, a Microsoft account or the internet?
 
-No. wine-pogue answers the game's licence check on your own computer, and signs you in to Xbox Live as an offline player (your gamertag and picture are in **Settings**, **Xbox Live**). Nothing reaches Microsoft, and games start with the network unplugged. LAN and direct-connect multiplayer still work.
+No. wine-pogue answers the game's licence check on your own computer, and signs you in to Xbox Live as an offline player (your gamertag, picture and Minecraft skin are in **Settings**, **Player profile**). Nothing reaches Microsoft, and games start with the network unplugged. LAN and direct-connect multiplayer still work.
 
 ### What's the difference between Wine and wine-pogue?
 

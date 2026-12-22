@@ -1,6 +1,18 @@
 # Minecraft Bedrock
 
-Pogue plays Minecraft for Windows (Bedrock Edition): the UWP versions, up to 1.21.114, from their `.appx` packages, and the newer GDK versions (1.21.120 on) from a copy installed on Windows. You can keep several versions side by side, play LAN games, and chat with a controller.
+Pogue plays Minecraft for Windows (Bedrock Edition): the UWP versions, up to 1.21.114, from their `.appx` packages, and the newer GDK versions (1.21.120 on) from a copy installed on Windows. You can keep several versions side by side, play LAN games, wear your own skin, and chat with a controller.
+
+## What works
+
+| | UWP (up to 1.21.114) | GDK (1.21.120 on) |
+|---|---|---|
+| Single player | ✅ | ✅ |
+| LAN games, hosting and joining | ✅ | ✅ |
+| Servers | ✅ those that don't check Microsoft accounts | ❌ |
+| Your name and skin from Pogue | ✅ | ✅ |
+| Marketplace, Realms | ❌ | ❌ |
+
+You're signed in with an offline account on your own PC, so all of this works without internet or a Microsoft account. See [LAN play](#lan-play) and [Servers](#servers).
 
 ## Getting the game
 
@@ -18,9 +30,21 @@ When Pogue is installed, Bedrock Downloader can hand a finished UWP download str
 3. In the **Install** window, click **Install**. Pogue unpacks it and sets it up; the progress shows at the top of the library.
 4. Select Minecraft and press **Play**.
 
-Before the first start, set your name: **Settings**, **Xbox Live**, **Gamertag**. Minecraft uses it as your player name in LAN games. (Left empty, it's your first name.) Minecraft keeps the name it gets on its first start, so changing the gamertag later doesn't rename you in a world you've already played; Minecraft's own settings can.
+Before the first start, set your name and skin (see [Your player](#your-player)). Minecraft keeps the name it gets on its first start, so changing the gamertag later doesn't rename you in a world you've already played; Minecraft's own settings can.
 
 Minecraft starts full screen. Its own `.mcpack` and `.mcworld` files, and `minecraft://` links, open in it from your file manager and browser.
+
+## Your player
+
+Set who you are in Minecraft in Pogue's **Settings**, **Player profile**. It's used by the UWP and GDK versions alike:
+
+- **Gamertag**: your player name, also in LAN games. Left empty, it's your first name.
+- **Minecraft skin**: **Choose a skin…** takes a skin PNG (64×64, 64×32 or 128×128), with classic or slim arms. You wear it from the next start, and other players on your network see it.
+- **Profile picture**: the picture of your offline Xbox account.
+
+You can also change your look in Minecraft's own Dressing Room, and it's kept. Pogue's skin is only put on again when you choose another one in Pogue.
+
+If someone sees you as Steve or Alex, they need to turn off **Only show trusted skins** in Minecraft's settings on their device.
 
 ## Several versions side by side
 
@@ -37,18 +61,28 @@ In the UWP versions, your worlds are in Minecraft's saves folder: click **Saves*
 
 LAN games work, as on Windows:
 
-1. One player opens a world, and in its settings turns on **Visible to LAN Players** (Minecraft's own option).
-2. The others go to **Play**, **Friends**, where the LAN game appears.
+1. One player opens a world, with **Multiplayer** and **Visible to LAN Players** on in its settings (Minecraft's own options).
+2. The others press **Play**. The game appears among their worlds, marked as a LAN world (older versions list it under **Friends**).
 
-The computers need to be on the same network. Don't tick **Block all network access** in Minecraft's options: that cuts LAN games off too.
+Everyone needs to be on the same network and on the same version of Minecraft. Don't tick **Block all network access** in Minecraft's options: that cuts LAN games off too.
 
-Realms and the Marketplace need Microsoft's servers, which aren't contacted: Minecraft is signed in as an offline Xbox player.
+Phones and tablets signed in to a real account can join a world you host. It doesn't work the other way round: their worlds only let in players with a real account.
+
+In the UWP versions, other Pogue players on your network with Minecraft open also show as online friends.
+
+## Servers
+
+**UWP versions** can join servers that don't check Microsoft accounts, such as your own Bedrock server with `online-mode=false`. In **Play**, **Servers**, press **Add server** and give its address and port. The server has to be the same version as your game.
+
+**GDK versions** can't join servers from the **Servers** tab. A Bedrock server on your own network (Mojang's server software, with `online-mode=false`) does show up among your worlds, like a LAN game, and can be joined there.
+
+The big public servers (The Hive, CubeCraft and so on) check for a real Microsoft account, so neither can join them. Realms and the Marketplace need Microsoft's servers, which are never contacted.
 
 ## Chatting with a controller
 
 Press **View** and **B** together (or **Shift+Esc**) for the in-game menu and choose **Keyboard**. Type with the D-pad or stick and **A**; **X** deletes, **Y** is a space, **Start** is done.
 
-Minecraft keeps running behind the menu (its **Pause Game** is Off from the start), so a LAN or online world doesn't stop for everyone else while you type, and your chat line appears in the game as you write it. If you'd rather have it pause, switch **Pause Game** to On in the menu: Pogue remembers that for Minecraft.
+Minecraft keeps running behind the menu (its **Pause Game** is Off from the start), so a LAN game or server doesn't stop for everyone else while you type, and your chat line appears in the game as you write it. If you'd rather have it pause, switch **Pause Game** to On in the menu: Pogue remembers that for Minecraft.
 
 The same menu has **Screenshot**, **Volume** and **Quit Game**. See [Controllers and the in-game menu](Controllers-and-the-in-game-menu).
 
