@@ -11,7 +11,7 @@ For an internet café, a club or a library, where many people play at one comput
 3. Choose a code and enter it twice. With it you open the whole of Pogue while arcade mode is on.
 4. Click **Turn on arcade mode**.
 
-Pogue now starts by itself when you log in to this computer, and shows that it is locked. Under **Games for visitors** in the same place you choose which games they see. A game marked with \* keeps its saves in one place for everybody, so each visitor finds what the one before left.
+Pogue now starts by itself when you log in to this computer, and shows that it is locked. Under **Games for visitors** in the same place you choose which games they see.
 
 **Forgotten the code?** Anybody who can use the computer's account can turn arcade mode off in a terminal. That also ends the pairing with Pogue Manager:
 
@@ -47,7 +47,6 @@ You can still update one computer by itself: choose **For the owner…**, enter 
 Pogue Manager can also send games to the computers, choose which ones visitors see, change settings, and give a computer its name and the owner's code.
 
 - Games are sent as `.pogue` files: see [Standalone games and .pogue files](Standalone-games-and-pogue-files). They come while people play, and are set up when the computer is free. Saves in the file are left out.
-- A Windows game or Store app keeps its saves in one place for everybody, so visitors only see it once you choose to show it. The same goes for Linux games other than AppImages, as they may save in their own folder.
 - The locked screen can have your own texts: a heading, and what is below it when nobody plays, when the time is over, when you locked it, and after a restart. You can also type them in **Settings**, **Advanced**.
 - The locked screen always shows the computer's name in the corner: the one you gave it, or else the name it has on the network. You can change it in Pogue Manager, or here in **Settings**, **Advanced**.
 - While Pogue Manager's web page is on, there is a QR code beside the name. Scan it with your phone to open this computer in Pogue Manager. A visitor who scans it only gets to the sign-in.
@@ -76,7 +75,7 @@ When a game crashes, its report goes to Pogue Manager. Nothing is sent to Pogue'
 
 When a session begins, Pogue asks the visitor for a name. One is suggested, the computer's own, and one press of a button takes it. After a minute without a key or a movement the question goes by itself, with that name.
 
-- Other visitors, invites and games get this name. It is kept for the session only: the next visitor finds nothing of it in Pogue, and your own gamertag stays as it is. A game that keeps one set of saves for everybody may keep a name in them.
+- Other visitors, invites and games get this name. It is kept for the session only: the next visitor finds nothing of it in Pogue, and your own gamertag stays as it is.
 - It can be typed with a keyboard, or with a controller or a finger on the letters shown then. The visitor can change it later with the button that shows it at the top. Games that are open get the new name at their next start.
 - A name has up to 15 characters. Games take letters and digits only: for a name without any, such as one of emoji, they get the computer's name.
 - If another visitor nearby has the name already, a number is added: "Alex 2".
@@ -107,7 +106,15 @@ It is not told what visitors type or save, nor any files, addresses or codes. Wi
 
 - The games, with a clock that counts down. A notice comes over the game 5 minutes and 1 minute before the end.
 - When the time is over, the game is paused and the screen locked. With more time, the game goes on where it was.
-- **What a visitor saves is kept for their session only.** It is deleted when you end the session or begin a new one. Your own saves are never touched.
+- **What a visitor saves is kept for their session only.** It is deleted when you end the session or begin a new one. That goes for every game: Windows games, Store apps, DOS, Linux and console games. Each visitor finds a game as you left it, with your saves and settings in it if it has any. Whatever they do in it, your own files and saves stay as they are.
+
+### When Windows games can't be shown
+
+Windows games, Store apps and some Linux games need a system that lets a program keep what is written apart. Most do. Ubuntu, and systems made from it, allow this only for programs they know: under **Games for visitors** Pogue then says that these games can't be shown, with a button **Allow it…**. It asks for an administrator's password and allows it for Pogue alone. In a script, do the same as root:
+
+```
+pogue --arcade-allow
+```
 
 The computer counts the time itself: it goes on without the network, and changing the clock makes no difference. After a restart it is locked, and goes on with the time that was left.
 
