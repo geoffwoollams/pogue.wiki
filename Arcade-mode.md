@@ -72,6 +72,27 @@ At the next login Pogue opens in arcade mode, joins your desk, and gets what gam
 
 When a game crashes, its report goes to Pogue Manager. Nothing is sent to Pogue's developer from the computer itself: you read the report at the desk, and choose there whether to send it.
 
+## Playing together
+
+Visitors can invite each other to a game and play it together, each at their own computer. Turn on **Visitors can play together with those at the other computers** in **Settings**, **Advanced**, on every computer that takes part, or from Pogue Manager.
+
+- The button with two people at the top shows who else is here and what they play. There a visitor also types the name that the others and their games see. It goes when their session ends.
+- The same two people on a game's picture open a lobby for that game. From there the visitor invites others, and starts the game for everyone who is ready. How the players find each other in the game itself: see [Playing together](Playing-together).
+- Each computer needs the game: visitors can't copy games from one to another.
+- Computers in arcade mode only see each other. Players at home, or on a laptop somebody brought along, neither see them nor are seen.
+- When a session ends, so do its lobby and its invites.
+
+## What the desk is told
+
+A computer in arcade mode tells Pogue Manager what happens there, for its log:
+
+- which games are started, how long they are played, and which crashed or didn't start,
+- who invites whom to which game, and whether that is accepted, declined, taken back or runs out; and who opens, joins, leaves or closes a lobby,
+- games the owner sends to another Pogue,
+- a visitor's new player name, a game that is paused and goes on, Pogue starting and stopping, a wrong code, and when the owner opens Pogue and leaves it again.
+
+It is not told what visitors type or save, nor any files, addresses or codes. Without arcade mode nothing of this is kept or sent. If you run such a place, let your visitors know.
+
 ## What a visitor sees
 
 - The games, with a clock that counts down. A notice comes over the game 5 minutes and 1 minute before the end.
