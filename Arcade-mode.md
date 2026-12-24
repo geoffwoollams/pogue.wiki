@@ -98,7 +98,7 @@ Visitors can invite each other to a game and play it together, each at their own
 
 - The button with two people at the top shows who else is here and what they play. Beside a player's name is the name of their computer.
 - The same two people on a game's picture open a lobby for that game. From there the visitor invites others, and starts the game for everyone who is ready. How the players find each other in the game itself: see [Playing together](Playing-together).
-- Each computer needs the game: visitors can't copy games from one to another.
+- Each computer needs the game: visitors can't copy games from one to another. A visitor's own laptop gets nothing from your computers either, and can't put anything on them.
 - Computers in arcade mode only see each other. Players at home, or on a laptop somebody brought along, neither see them nor are seen.
 - When a session ends, so do its lobby and its invites.
 
