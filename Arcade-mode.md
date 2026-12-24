@@ -94,7 +94,7 @@ Visitors can invite each other to a game and play it together, each at their own
 
 ## What the desk is told
 
-A computer in arcade mode tells Pogue Manager what happens there, for its log:
+A computer in arcade mode tells Pogue Manager what happens there, for its log, with the time and the visitor's player name. What happens while Pogue Manager is closed comes when it is open again:
 
 - which games are started, how long they are played, and which crashed or didn't start,
 - who invites whom to which game, and whether that is accepted, declined, taken back or runs out; and who opens, joins, leaves or closes a lobby,
