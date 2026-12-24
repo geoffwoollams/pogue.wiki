@@ -47,8 +47,10 @@ You can still update one computer by itself: choose **For the owner…**, enter 
 Pogue Manager can also send games to the computers, choose which ones visitors see, change settings, and give a computer its name and the owner's code.
 
 - Games are sent as `.pogue` files: see [Standalone games and .pogue files](Standalone-games-and-pogue-files). They come while people play, and are set up when the computer is free. Saves in the file are left out.
-- A Windows game or Store app keeps its saves in one place for everybody, so visitors only see it once you choose to show it.
+- A Windows game or Store app keeps its saves in one place for everybody, so visitors only see it once you choose to show it. The same goes for Linux games other than AppImages, as they may save in their own folder.
 - The locked screen can have your own texts: a heading, and what is below it when nobody plays, when the time is over, when you locked it, and after a restart. You can also type them in **Settings**, **Advanced**.
+- The locked screen always shows the computer's name in the corner: the one you gave it, or else the name it has on the network. You can change it in Pogue Manager, or here in **Settings**, **Advanced**.
+- While Pogue Manager's web page is on, there is a QR code beside the name. Scan it with your phone to open this computer in Pogue Manager. A visitor who scans it only gets to the sign-in.
 - Only games that came from the desk can be removed from there.
 
 ## Setting up new computers
