@@ -72,11 +72,21 @@ At the next login Pogue opens in arcade mode, joins your desk, and gets what gam
 
 When a game crashes, its report goes to Pogue Manager. Nothing is sent to Pogue's developer from the computer itself: you read the report at the desk, and choose there whether to send it.
 
+## A visitor's name
+
+When a session begins, Pogue asks the visitor for a name. One is suggested, the computer's own, and one press of a button takes it. After a minute without a key or a movement the question goes by itself, with that name.
+
+- Other visitors, invites and games get this name. It is kept for the session only: the next visitor finds nothing of it in Pogue, and your own gamertag stays as it is. A game that keeps one set of saves for everybody may keep a name in them.
+- It can be typed with a keyboard, or with a controller or a finger on the letters shown then. The visitor can change it later with the button that shows it at the top. Games that are open get the new name at their next start.
+- A name has up to 15 characters. Games take letters and digits only: for a name without any, such as one of emoji, they get the computer's name.
+- If another visitor nearby has the name already, a number is added: "Alex 2".
+- You don't want the question? Turn off **Ask each visitor for a name** in **Settings**, **Advanced**, or from Pogue Manager. Everybody then has your gamertag, or the computer's name if you have set none.
+
 ## Playing together
 
 Visitors can invite each other to a game and play it together, each at their own computer. Turn on **Visitors can play together with those at the other computers** in **Settings**, **Advanced**, on every computer that takes part, or from Pogue Manager.
 
-- The button with two people at the top shows who else is here and what they play. There a visitor also types the name that the others and their games see. It goes when their session ends.
+- The button with two people at the top shows who else is here and what they play. Beside a player's name is the name of their computer.
 - The same two people on a game's picture open a lobby for that game. From there the visitor invites others, and starts the game for everyone who is ready. How the players find each other in the game itself: see [Playing together](Playing-together).
 - Each computer needs the game: visitors can't copy games from one to another.
 - Computers in arcade mode only see each other. Players at home, or on a laptop somebody brought along, neither see them nor are seen.
