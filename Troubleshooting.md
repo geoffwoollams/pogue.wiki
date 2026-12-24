@@ -28,7 +28,7 @@ Every game's sidebar has:
 
 The same are in its game menu: **View the last log**, **View the crash backtrace**, **Copy a problem report** and **Submit the last log to the developer…**.
 
-The logs themselves are kept in `~/.local/share/wine-pogue/logs/` (Store apps) and `~/.local/share/pogue/logs/` (Windows games and games from other launchers). The last line of a log says how the game ended.
+The logs themselves are kept in `~/.local/share/wine-pogue/logs/` (Store apps) and `~/.local/share/pogue/logs/` (Windows, Xbox, PlayStation and Android games, and games from other launchers). The last line of a log says how the game ended.
 
 ## Crash reports
 
@@ -61,12 +61,59 @@ Never your name, gamertag, location, saves, screenshots or files. When nothing h
 
 To turn them off, untick **Send analytics each time Pogue opens**.
 
+## Console games
+
+Pogue 0.8.0 and older don't have console games.
+
+### Computers that don't find each other
+
+Check these in order. Each is explained in [Playing together](Playing-together#when-a-computer-isnt-found):
+
+1. The game is in its own System Link, LAN or link cable mode on both computers.
+2. Both have the same edition of the game, with the same updates.
+3. The [firewall](Playing-together#ports-and-firewalls) of each lets the game in.
+4. Still nothing: enter the other computer's address in **Settings**, **Advanced**, **Computers that aren't found**, on one of the two.
+
+### Slow console games
+
+Xbox 360 and PlayStation 3 games ask the most of a computer, and some are too slow on any but the fastest.
+
+- Set **Resolution** to **1x** in the game's **Options**. This helps when the graphics card is what is too slow.
+- Turn off the patches you ticked, above all those for a higher frame rate.
+- PlayStation 3: untick **Smooth edges**. Setting **Processor** to **Fast** helps some games and breaks others, so set it back if the game misbehaves.
+- PlayStation 2: set **Accuracy** to **Normal** or **Fast**.
+- On a laptop, plug in the charger. If it has two graphics cards, choose **The fast one** in **Settings**, **PlayStation**.
+- With several players at one computer, play with fewer. Every player's game takes as much as the first.
+
+Short stops the first time something is drawn are normal, and get rarer as you play.
+
+### The first start of a PlayStation 3 game takes minutes
+
+The game is made ready for your computer, with a bar that shows how far it is. Let it finish: later starts take seconds. It happens again after an update of ps3-pogue or of the graphics driver.
+
+### What Pogue says
+
+| Message | What to do |
+|---|---|
+| "this disc image is damaged or incomplete" | Make the image again from your disc |
+| "its files aren't where they were" | The game's files were moved or deleted. Put them back, or drop them on Pogue where they are now |
+| "this disc image is encrypted, and its key isn't beside it" | PlayStation 3: put the key beside the image, with the same name, ending in `.dkey` or `.key` |
+| "PlayStation 2 games need the BIOS of a PlayStation 2" | [Add yours](PlayStation-games#the-playstation-2-bios) |
+| "the graphics card can't run it", or "the graphics card or its driver is too old" | Install the newest driver for it. See [what each console needs](Runners#what-the-computer-needs) |
+| "another … game is running: close it first" | One game of a console runs at a time. **Several players…** is for more players |
+| "player …'s controller isn't plugged in" | Plug it in, or choose another in **Several players…** |
+
+Android games have [a list of their own](Android-games#if-something-goes-wrong).
+
 ## Common fixes
+
+These are for Windows and DOS games. The rows about runners are for Pogue 0.8.0 and older, which have [three to choose from](Getting-started#pogue-080-and-older-three-wine-pogue-runners).
+
 
 | What happens | Try |
 |---|---|
-| Web pages inside a game (ads, news, sign-in or help pages) are blank | Give it the runner with web views: its **Options**, **Runner:**, **With web views (Wine Gecko)** (Pogue downloads it). |
-| "… is a 32-bit game and the 64-bit-only runner can't run it", or a DOS or Windows 3.x game won't start | Use the standard runner: **Settings**, **Runner**, **Standard** (**Download** it first if needed). |
+| Web pages inside a game (ads, news, sign-in or help pages) are blank | Pogue 0.8.0 and older: give it the runner with web views: its **Options**, **Runner:**, **With web views (Wine Gecko)** (Pogue downloads it). |
+| "… is a 32-bit game and the 64-bit-only runner can't run it", or a DOS or Windows 3.x game won't start | Pogue 0.8.0 and older: use the standard runner: **Settings**, **Runner**, **Standard** (**Download** it first if needed). |
 | No game opens a window; Pogue says "There's no X11 display" | Install Xwayland (the `xwayland` or `xorg-xwayland` package), or turn it on in your desktop's settings, then restart Pogue. |
 | An old Windows game says it needs Windows 95 (or another version) | Its options, **Windows version:**. |
 | A Windows 95-era game has wrong colours, or its pointer leaves trails | Tick **256-colour screen** in its options. |
@@ -86,4 +133,4 @@ Each game's options also have **Show the frame rate (DXVK)**, **MangoHud overlay
 
 ## Still stuck?
 
-Check the [tested apps](https://github.com/geoffwoollams/wine-pogue/wiki/Tested-apps) list to see how a game has done so far, then open an issue on [Pogue](https://github.com/geoffwoollams/pogue/issues) or [wine-pogue](https://github.com/geoffwoollams/wine-pogue/issues) with **Copy problem report**'s text.
+Check the [tested apps](https://github.com/geoffwoollams/wine-pogue/wiki/Tested-apps) list to see how a game has done so far, then open an issue on [Pogue](https://github.com/geoffwoollams/pogue/issues) or, for a Windows game, [wine-pogue](https://github.com/geoffwoollams/wine-pogue/issues) with **Copy problem report**'s text.

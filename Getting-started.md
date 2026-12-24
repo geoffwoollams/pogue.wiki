@@ -2,16 +2,16 @@
 
 ## What you need
 
-- A 64-bit (x86-64) Linux computer. Pogue itself runs on almost any distribution; the games run on wine-pogue, which needs glibc 2.35 or newer (Ubuntu 22.04, Linux Mint 21, Debian 12, Fedora 36 or anything newer).
+- A 64-bit Linux computer: x86-64 (Intel and AMD, which is most PCs), or [ARM64](Runners#arm64-computers), which Pogue 0.8.0 and older don't have. Pogue itself runs on almost any distribution; what the games run on needs glibc 2.35 or newer (Ubuntu 22.04, Linux Mint 21, Debian 12, Fedora 36 or anything newer).
 - A graphics card with a Vulkan driver (recent Mesa, or NVIDIA's driver).
 - Python 3, which nearly every distribution has already.
 - On a Wayland desktop, Xwayland (games draw through X11). Pogue tells you if it's missing.
 
-Nothing needs root, and there's nothing to install from your package manager.
+Nothing needs root, and there's nothing to install from your package manager. Android games are the exception: see [what they need](Android-games#what-it-needs). Some console games need more of the computer: see [Runners](Runners#what-the-computer-needs).
 
 ## Download and start Pogue
 
-1. Download **`pogue-x86_64`** from the [releases page](https://github.com/geoffwoollams/pogue/releases).
+1. Download **`pogue-x86_64`** from the [releases page](https://github.com/geoffwoollams/pogue/releases). On an ARM64 computer (`uname -m` says `aarch64`), take **`pogue-aarch64`** if the release has it.
 2. Make it executable: in most file managers, right-click it, open **Properties** and tick "Allow executing file as program" (or similar). Or in a terminal:
 
    ```bash
@@ -53,9 +53,15 @@ Click **Start**. Everything here can be changed later in **Settings**.
 
 Once wine-pogue is in place, Pogue prepares everything games need, in the background: its Wine prefixes, the Microsoft frameworks Store apps use, the Windows 3.x runtimes, wine-pogue's DOSBox-X for DOS games, and a few other pieces. Each download is checked before it's used. You can add games meanwhile; they start once setup has finished.
 
+Versions after 0.8.0 also download what Xbox, PlayStation and Android games run on. A card at the foot of the library shows how far each kind is, and goes once everything is there. You can fold it to a small button. If it says **Needs a file from you**, that is the [PlayStation 2 BIOS](PlayStation-games#the-playstation-2-bios), which only PlayStation 2 games need.
+
 ## The runners
 
-A runner is the copy of wine-pogue that games run on. There are three, and you pick in **Settings**, **Runner**:
+A runner is what a game runs on. Pogue has one for each kind of game, and picks it by itself: wine-pogue for Windows and DOS games, and others for consoles and Android. [Runners](Runners) lists them all, with what they need and where they are kept.
+
+### Pogue 0.8.0 and older: three wine-pogue runners
+
+These versions have a choice of three wine-pogue runners, in **Settings**, **Runner**. Later ones have a single runner that does everything, web pages included, and no such choice. Your games, saves and settings stay as they are when you update.
 
 | In Settings | Download | For |
 |---|---|---|
@@ -71,7 +77,7 @@ If you build wine-pogue yourself, **Settings**, **Runner**, **A folder of my own
 
 ## Updates
 
-On each start Pogue checks for new versions of itself and of wine-pogue.
+On each start Pogue checks for new versions of itself, of wine-pogue and of the other [runners](Runners).
 
 - A new wine-pogue downloads in the background while you keep playing, and is put in place once no game is running. A notice at the top shows its progress.
 - A new Pogue downloads, then Pogue restarts into it.
@@ -100,7 +106,7 @@ Games started this way still count play time, update first when needed, and have
 
 ## Moving around the library
 
-- The top bar has **+ Install**, the search box, the filter (**All**, **UWP**, **16-bit**, **Win32**, **External**), **List** or **Grid**, the sort (**Name**, **Last opened**, **Play time**) and the card size.
+- The top bar has **+ Install**, the search box, the filter (**All**, **Windows**, **Xbox**, **PlayStation**, **Android**, **External**; in Pogue 0.8.0, **All**, **UWP**, **16-bit**, **Win32**, **External**), **List** or **Grid**, the sort (**Name**, **Last opened**, **Play time**) and the card size.
 - Select a game to see it in the sidebar: **Play**, its options, folders, logs and more. **Ctrl+B** hides or shows the sidebar.
 - Right-click a game (or press **Space**, or **X**, **Y** or **Start** on a controller) for its game menu: everything you can do with it.
 - **F11** switches fullscreen.

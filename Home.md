@@ -1,8 +1,18 @@
 # Pogue
 
-*Forty years of Windows games, one library.*
+*Forty years of games, one library.*
 
-Pogue is a game library for Linux that installs and plays Windows games and apps from every era: DOS games, Windows 3.x programs, whole Windows 3.x to ME installs, Windows 95 and 98 games, Microsoft Store (UWP) apps, Windows Phone games and GDK games such as Minecraft for Windows. It runs them all with [wine-pogue](https://github.com/geoffwoollams/wine-pogue), a patched Wine with its own DOSBox-X, which Pogue downloads and keeps up to date for you.
+Pogue is a game launcher for Linux, with games of many kinds in one library:
+
+- **Windows**: DOS games, Windows 3.x programs, whole Windows installs from 1.0 to NT 4.0, Windows 95 and 98 games, today's Windows games, Microsoft Store (UWP) apps, Windows Phone games and GDK games such as Minecraft for Windows
+- **Xbox**: the original Xbox and the Xbox 360
+- **PlayStation**: PlayStation, PlayStation 2 and PlayStation 3
+- **Android** games
+- the games you have in **Steam, Lutris, Heroic and Bottles**
+
+What each kind of game [runs on](Runners) is downloaded and kept up to date for you. You bring the games.
+
+Pogue 0.8.0 and older don't have the Xbox, PlayStation and Android games.
 
 Pogue is one file with no installer, works with a mouse, a keyboard or a controller, and is at home on a Steam Deck.
 
@@ -10,16 +20,24 @@ Download it from the [releases](https://github.com/geoffwoollams/pogue/releases)
 
 ## Start here
 
-- [Getting started](Getting-started): download, first start, runners, updates, Steam Deck
-- [Adding games](Adding-games): Store apps, installers, discs, DOS and Windows 3.x games, other launchers
+- [Getting started](Getting-started): download, first start, updates, Steam Deck
+- [Adding games](Adding-games): Store apps, installers, discs, DOS, console and Android games, other launchers
+- [Runners](Runners): what each kind of game runs on, and what it needs
 - [FAQ](FAQ)
 
 ## Playing
 
 - [Controllers and the in-game menu](Controllers-and-the-in-game-menu)
+- [Playing together](Playing-together): several computers, or several players at one
 - [DOS games](DOS-games)
 - [Saves and versions](Saves-and-versions)
 - [Minecraft Bedrock](Minecraft-Bedrock)
+
+## Consoles and Android
+
+- [Xbox games](Xbox-games): the original Xbox and Xbox 360
+- [PlayStation games](PlayStation-games): PlayStation, PlayStation 2 and PlayStation 3
+- [Android games](Android-games)
 
 ## Old Windows
 
@@ -29,6 +47,7 @@ Download it from the [releases](https://github.com/geoffwoollams/pogue/releases)
   - [Windows 95](Windows-95)
   - [Windows 98](Windows-98)
   - [Windows ME](Windows-ME)
+  - [Windows NT](Windows-NT)
 
 ## Moving games around
 
