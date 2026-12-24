@@ -29,8 +29,16 @@ What stays behind:
 
 - everything else in the Wine prefix: registry entries, and saves a Windows game keeps in Documents or AppData rather than in its own folder;
 - the settings Windows 3.x games keep in `C:\WINDOWS`;
-- a console game's saves, and games installed on a console's own disk;
-- whole Windows installs (see [Old Windows](Old-Windows)), which a bundle can't carry yet.
+- a console game's saves, a BIOS or a console's own software, and a bought PlayStation 3 game's licence (a game that needs one can't be exported);
+- whole Windows installs (see [Old Windows](Old-Windows)): only [Pogue Manager](Arcade-mode#games-and-settings-from-the-desk) can take those, for your own computers.
+
+Pogue 0.8.0 and older leave these out, and newer ones take them along:
+
+- PlayStation 3 games installed on the console's own disk, and the updates and extra content installed for a game there. On the other computer a newer update that is there already stays.
+- An Xbox 360 game's updates and extra content.
+- How a console game is set up: its options and patches, and the name you gave it.
+- Linux games in a folder, if you added the whole folder to Pogue and it is the game's own. Saves in that folder stay behind. Pogue asks on the other computer whether you trust the game.
+- What the Microsoft Store says about a Store app's add-ons.
 
 ### Importing
 
