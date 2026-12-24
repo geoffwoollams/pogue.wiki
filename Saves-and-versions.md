@@ -35,6 +35,12 @@ A new version is set up once, straight away, in a prefix of its own (a few hundr
 
 Use **Uninstall…** on that version's entry. Its saves and settings are only deleted if you tick **Also delete its saves and settings**.
 
+## Earlier saves
+
+Pogue copies a game's saves when it has closed and they have changed. **Earlier saves…** in the sidebar lists the copies of a console game or a Store app, with **Go back to this** beside each. What is there now is copied first, so you can return to it.
+
+Pogue keeps the ten newest copies, the last of each of the 14 newest days and of the 12 newest months you played, and every one you tick **Keep** for. A game's copies take up to 1 GB. Saves of Windows, DOS and Android games aren't copied. Pogue 0.8.0 and older don't have this.
+
 ## Keeping saves safe
 
 Uninstalling a game never deletes its saves unless you tick the box that says so. Still, saves are worth a copy now and then:

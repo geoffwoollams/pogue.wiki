@@ -1,6 +1,6 @@
 # Controllers and the in-game menu
 
-Xbox, PlayStation and Switch controllers work everywhere in Pogue and in every kind of game it runs: Store and phone games, Windows games, Windows 3.x and DOS games, even file dialogs.
+Xbox, PlayStation and Switch controllers work everywhere in Pogue and in nearly every kind of game it runs: Store and phone games, Windows games, Windows 3.x and DOS games, Xbox and PlayStation games, even file dialogs. The exception is [Android games](Android-games), where they only work in the in-game menu so far.
 
 ## Pogue with a controller (or a keyboard)
 
@@ -25,7 +25,7 @@ Pogue only reads the controller while its window is in front, so it doesn't reac
 
 Press **View** and **B** together on a controller (**Create** and **○** on PlayStation, **−** and **A** on Switch), or **Shift+Esc** on the keyboard. A menu slides in over the game, with the time, the battery on a laptop or Steam Deck, and the game's picture and name. The game never sees that B.
 
-It works in every game wine-pogue runs, whether you started it from Pogue, a menu launcher, Steam (Gaming Mode included), Lutris or Heroic.
+It works in every game wine-pogue runs, whether you started it from Pogue, a menu launcher, Steam (Gaming Mode included), Lutris or Heroic. Console and Android games have the same menu, with [the parts that suit them](#in-console-and-android-games).
 
 Move with the D-pad or stick and choose with **A**. **B**, **Esc** or **Start** goes back to the game.
 
@@ -42,11 +42,27 @@ While the menu is open, Store and phone apps are suspended the way Windows does 
 
 A controller that disconnects in the middle of a game opens the menu, with the game paused.
 
+### In console and Android games
+
+These have **Resume**, **Pause Game**, **Volume**, **Screenshot** and **Quit Game**, and besides them:
+
+| Games | Also in the menu |
+|---|---|
+| Xbox | **Save State** and **Load State**, ten slots for each game |
+| PlayStation, PlayStation 2 | **Save State** and **Load State**, ten slots for each game, and **Change Disc** for a game on several |
+| Xbox 360, PlayStation 3, Android | no saved states: save in the game itself |
+
+The game waits while the menu is open, unless **Pause Game** is Off, but not while it is [played with others](Playing-together), as they don't wait.
+
+### Several players at one computer
+
+With **Several players…**, each player has a game of their own, and **each controller opens the menu of its own player's game**. The others play on. **Shift+Esc** opens the menu of the player who has the keyboard. **Quit Game** ends that player's game only. See [Playing together](Playing-together#several-players-at-one-computer).
+
 ### Achievements
 
 When a game unlocks an Xbox Live achievement, a small notice shows at the top of the screen for a few seconds, without pausing the game. For now it shows the achievement's number; the names and pictures live on Xbox Live's servers. Everything the game reports is kept, so they can be filled in later.
 
-Your gamertag, picture and Minecraft skin are set in **Settings**, **Player profile**. Games see you signed in as that player, and nothing reaches Microsoft.
+Your gamertag, picture and Minecraft skin are set in **Settings**, **Player profile** (**Xbox Live** in Pogue 0.8.0). Games see you signed in as that player, and nothing reaches Microsoft.
 
 ## Closing a game without a controller
 
@@ -55,6 +71,24 @@ Many Store games have no Exit in their menus. Besides the in-game menu's **Quit 
 - **Move the mouse to the very top of the screen** (or of the game's window). A title bar slides down with minimise, full screen and close (**✕**) buttons. On a touch screen, swipe down from the top.
 - In Pogue, a running game's **Play** button becomes **Stop**. A game that hasn't closed after 10 seconds is ended.
 - **Focus**, beside **Stop**, brings a running game back to the front.
+
+## Who plays with which controller
+
+In Xbox and PlayStation games every controller, and the keyboard, is player 1's at first. For two or more players on one console, open **Players** in the game's sidebar and choose a player for each controller. It counts for every game of that console, from its next start. Two controllers of the same kind are told apart by a number.
+
+On a keyboard, these are the keys of the PlayStation and Xbox games:
+
+| PlayStation | Key | Xbox | Key |
+|---|---|---|---|
+| Left stick | W A S D | Left stick | W A S D |
+| Right stick | I J K L | Right stick | Arrow keys |
+| D-pad | Arrow keys | D-pad | I J K L |
+| Cross, circle, square, triangle | Space, C, R, F | A, B, X, Y | Space, C, R, F |
+| L1, R1 | Q, E | White, Black | Q, E |
+| L2, R2 | Z, X | Triggers | Z, X |
+| Start, Select | Enter, Tab | Start, Back | Enter, Tab |
+
+The Xbox columns are for the original Xbox.
 
 ## Controllers in DOS and Windows 3.x games
 

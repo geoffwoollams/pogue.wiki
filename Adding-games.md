@@ -2,7 +2,7 @@
 
 There are two ways to add anything:
 
-- **Drop it on Pogue's window**: a package file, an installer, a game's program, a game's folder, a disc image or a `.pogue` file. Pogue works out what it is.
+- **Drop it on Pogue's window**: a package file, an installer, a game's program, a game's folder, a disc image, a console, Android or Linux game, or a `.pogue` file. Pogue works out what it is.
 - Or use **+ Install** in the top bar, which has an entry for each kind:
   - **From a package file (.appx, .msix, bundles)…**
   - **From a package folder…**
@@ -10,9 +10,14 @@ There are two ways to add anything:
   - **A Windows game: run its installer (.exe, .msi)…**
   - **A Windows game: its installed folder…**
   - **A Windows game: its program (.exe)…**
-  - **Windows 3.x to ME: its setup disks or CD folder, or an installed one's folder…**
-  - **Windows 3.x to ME: a CD image, floppy disk image or hard disk image…**
+  - **An Android game (.apk, .xapk, .apks, .apkm)…**
+  - **A console game: its file, disc image or package…**
+  - **Console games: a folder with one or more…**
+  - **Old Windows from a folder: setup disk files, a CD's files or an installed Windows…**
+  - **Old Windows from an image file: a CD (.iso), floppy (.img) or hard disk image…**
   - **Look for games already on this PC**
+
+Pogue 0.8.0 and older don't have the Android and console entries, and word the ones for old Windows a little differently.
 
 You can drop several things at once. Each becomes a game of its own, and anything Pogue needs to ask about is asked one at a time.
 
@@ -77,7 +82,7 @@ Drop a disc image: `.iso`, `.cue`/`.bin`, `.mdf`/`.mds`, `.ccd`/`.img`, `.nrg` o
 
 ## DOS games
 
-Drop the game's program (`.exe`, or a DOS `.com`) on the window, as for any Windows game. Pogue recognises it as a DOS game, names it, and runs it in wine-pogue's own DOSBox-X: full screen, a CRT-style picture, sound and music, at a speed suited to the game's year.
+Drop the game's program (`.exe`, or a DOS `.com`) on the window, as for any Windows game. Pogue recognises it as a DOS game, names it, and runs it in wine-pogue's own DOSBox-X: full screen, a CRT-style picture, sound and music, at a speed suited to the game's year. In Pogue 0.8.0 and older, DOS games need the standard runner or the one with web views, not the 64-bit only one.
 
 Each DOS game has **DOS settings** and **Controller** sections in its sidebar. All about them: [DOS games](DOS-games).
 
@@ -87,11 +92,51 @@ If the game came on a CD, choose its image under **CD image:** in its options: D
 
 Drop the program's `.exe`. Pogue names it from the name the program gives itself (Ski Free, Chip's Challenge, Kye ...), takes its icon, and runs it full screen and scaled up sharp on the 256-colour display it was made for, with MIDI music.
 
-Windows 3.x games and DOS games share one prefix, `~/.local/share/pogue/prefixes/retro`: one C: drive, as they were made for. Their sidebar has a **Controller** section, and their options **Start in a window**, **Keep its original size when enlarged** and **Scale in full screen:**.
+Windows 3.x games and DOS games share one prefix, `~/.local/share/pogue/prefixes/retro`: one C: drive, as they were made for. Their sidebar has a **Controller** section, and their options **Start in a window**, **Keep its original size when enlarged** and **Scale in full screen:**. Like DOS games, they can't use the 64-bit only runner of Pogue 0.8.0 and older.
 
-## Whole Windows installs (3.x to ME)
+## Whole Windows installs
 
 Pogue can also add a whole old Windows: an installed copy's folder, a hard disk image, or its setup floppies or CD to install it from. It boots in DOSBox-X like a PC of its time. This has a page of its own: [Old Windows](Old-Windows).
+
+## Console games
+
+Drop a disc image, a game's folder or a package, or a folder with many of them. Pogue tells the consoles apart by what is on the disc. The files stay where they are, and have to stay there.
+
+| Console | What you can add | More |
+|---|---|---|
+| Xbox | `.iso`, `.xiso`, `.cci`, `.chd`, or a folder with `default.xbe` | [Xbox games](Xbox-games) |
+| Xbox 360 | `.iso`, a folder with `default.xex`, or a Games on Demand or Xbox Live Arcade package | [Xbox games](Xbox-games) |
+| PlayStation | `.cue` with its `.bin` files, `.bin`, `.img`, `.chd`, `.pbp` | [PlayStation games](PlayStation-games) |
+| PlayStation 2 | `.iso`, `.chd`, `.cso`, `.zso`. **These need [a BIOS](PlayStation-games#the-playstation-2-bios), which you bring** | [PlayStation games](PlayStation-games) |
+| PlayStation 3 | a disc's folder, `.iso`, `.pkg` | [PlayStation games](PlayStation-games) |
+| PSP | `.iso`, `.cso`, `.chd`, `.pbp`, or a folder with an `EBOOT.PBP` | [PlayStation games](PlayStation-games) |
+| GameCube, Wii | `.iso`, `.gcm`, `.rvz`, `.wia`, `.wbfs`, `.ciso`, `.gcz`, `.wad`, `.dol` | [Nintendo and Sega games](Nintendo-and-Sega-games) |
+| Nintendo DS | `.nds`, or a `.zip` or `.7z` with one in it | [Nintendo and Sega games](Nintendo-and-Sega-games) |
+| Dreamcast | `.gdi`, `.chd`, `.cue`, `.cdi`, `.m3u` | [Nintendo and Sega games](Nintendo-and-Sega-games) |
+| Older consoles | `.nes`, `.sfc`, `.smc`, `.z64`, `.n64`, `.v64`, `.gb`, `.gbc`, `.gba`, `.md`, `.gen`, `.bin`, `.sms`, or a `.zip` or `.7z` with one in it | [Nintendo and Sega games](Nintendo-and-Sega-games) |
+
+Drop all the discs of a game on several, and they become one game in the library.
+
+Pogue 0.8.0 and older don't have this.
+
+## Classic adventures, Flash and Linux games
+
+Drop an adventure's folder, a `.swf` or `.dcr` file, or an AppImage, a program or the folder of a Linux game. See [Adventures, Flash and Linux games](Adventures-Flash-and-Linux-games). Pogue 0.8.0 and older don't have this.
+
+## Folders with games
+
+In **Settings**, **Library** you can choose folders that Pogue looks through when it starts and while it is open, also on a USB disk or a network share.
+
+- **Console games are added by themselves** and stay where they are.
+- Packages, installers and PC games are listed, for you to install.
+- When a folder is away, its games are greyed until it is back. None is lost.
+- A game you removed isn't added again until you say so.
+
+Pogue 0.8.0 and older don't have this.
+
+## Android games
+
+Drop an `.apk`, `.xapk`, `.apks` or `.apkm`. See [Android games](Android-games). Pogue 0.8.0 and older don't have this.
 
 ## Games already on this PC
 

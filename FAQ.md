@@ -2,11 +2,18 @@
 
 ### What does Pogue run?
 
-Windows games and apps from every era: DOS games, Windows 3.x programs, whole Windows 3.x to ME installs, Windows 95 and 98 games, other Windows games and programs, Microsoft Store (UWP) apps and games, Windows 8 apps, Windows Phone games and GDK games such as Minecraft for Windows. See [Adding games](Adding-games).
+- **Windows games and apps from every era**: DOS games, Windows 3.x programs, whole Windows installs from 1.0 to NT 4.0, Windows 95 and 98 games, other Windows games and programs, Microsoft Store (UWP) apps and games, Windows 8 apps, Windows Phone games and GDK games such as Minecraft for Windows.
+- **[Xbox](Xbox-games)** and Xbox 360 games.
+- **[PlayStation](PlayStation-games)**, PlayStation 2, PlayStation 3 and PSP games.
+- **[Nintendo and Sega](Nintendo-and-Sega-games)** games, from the NES and Master System to the Wii and Dreamcast.
+- **[Classic adventures, Flash and Linux](Adventures-Flash-and-Linux-games)** games.
+- **[Android](Android-games)** games.
+
+Pogue 0.8.0 and older only have the first of these. See [Adding games](Adding-games).
 
 ### Which games work?
 
-Lots, but not all. wine-pogue keeps a list of [tested apps](https://github.com/geoffwoollams/wine-pogue/wiki/Tested-apps) with how each one does. If a game doesn't work, see [Troubleshooting](Troubleshooting).
+Lots, but not all. For Windows games, wine-pogue keeps a list of [tested apps](https://github.com/geoffwoollams/wine-pogue/wiki/Tested-apps) with how each one does. If a game doesn't work, see [Troubleshooting](Troubleshooting).
 
 ### Where do I get Store app packages?
 
@@ -18,9 +25,17 @@ Pogue doesn't download apps; it installs the ones you have:
 
 Encrypted Store downloads (`.eappx`, `.emsix`) can't be used.
 
+### Do I need files from a console?
+
+Only for the PlayStation 2, whose games need the BIOS of a PlayStation 2 of your own. PlayStation 3 games need the console's software, which Pogue downloads from Sony by itself. The others need nothing. See [PlayStation games](PlayStation-games#the-playstation-2-bios).
+
+### Can I play with friends?
+
+Yes, in games that have a LAN, System Link or link cable mode: on one network, over a VPN such as Tailscale, or two to four players at one computer. Pogue shows who is there and lets you invite them. See [Playing together](Playing-together). DOS games have [a network play of their own](DOS-games#network-play-ipx).
+
 ### Does a Store game need the Microsoft Store, a Microsoft account or the internet?
 
-No. wine-pogue answers the game's licence check on your own computer, and signs you in to Xbox Live as an offline player (your gamertag, picture and Minecraft skin are in **Settings**, **Player profile**). Nothing reaches Microsoft, and games start with the network unplugged. LAN and direct-connect multiplayer still work.
+No. wine-pogue answers the game's licence check on your own computer, and signs you in to Xbox Live as an offline player (your gamertag, picture and Minecraft skin are in **Settings**, **Player profile**, which Pogue 0.8.0 calls **Xbox Live**). Nothing reaches Microsoft, and games start with the network unplugged. LAN and direct-connect multiplayer still work.
 
 ### What's the difference between Wine and wine-pogue?
 
@@ -40,7 +55,9 @@ Yes. wine-pogue's runners are ordinary Wine runners; its [README](https://github
 
 ### Which runner should I pick?
 
-There's only one: Pogue downloads it and keeps it up to date. It runs Store, Windows, Windows Phone, Windows 3.x and DOS games, and shows the web pages some of them have inside. Earlier versions had three to choose from; see [Getting started](Getting-started#the-runner).
+None: Pogue picks the right [runner](Runners) for each game by itself.
+
+Only Pogue 0.8.0 and older have a choice, of three wine-pogue runners. There, take the **Standard** one, unless a game shows web pages inside it: then **With web views (Wine Gecko)**. **64-bit only** is the smallest, but can't run 32-bit, DOS or Windows 3.x games. Pogue offers the web views runner by itself when a game needs it. See [Getting started](Getting-started#the-runners).
 
 ### How do I quit a game that has no Quit?
 
@@ -56,13 +73,17 @@ Yes: make an [offline installer](Offline-installer) on a computer with internet.
 
 ### Does Pogue send anything about me?
 
-Only if you choose to: crash reports when you send them (or turn on sending them automatically), and analytics if you turn them on. Both are described on [Troubleshooting](Troubleshooting#crash-reports).
+To its developer, only if you choose to: crash reports when you send them (or turn on sending them automatically), and analytics if you turn them on. Both are described on [Troubleshooting](Troubleshooting#crash-reports).
+
+Players on your own network and VPNs see your gamertag, your picture and what you play only if you turn that on: see [Playing nearby](Playing-together#playing-nearby).
 
 Games that ask where you are (Weather, maps) get your location, which Pogue looks up when it has none, using your desktop's location service or else beaconDB, with place names from OpenStreetMap. **Settings**, **General**, **Location** shows it, lets you choose a town or city instead, or **Clear** it, after which games are told location is off and Pogue doesn't look again.
 
 ### Does Pogue need root, or change my system?
 
-No. Everything lives in your home folder: Pogue in `~/.local/share/pogue`, wine-pogue's data in `~/.local/share/wine-pogue`, and the games it installs in `~/Games/Pogue`.
+No, with one exception. Everything lives in your home folder: Pogue and its console games' saves in `~/.local/share/pogue`, wine-pogue's data in `~/.local/share/wine-pogue`, Android and its games in `~/.local/share/waydroid-pogue`, and the games it installs in `~/Games/Pogue`.
+
+The exception is [Android games](Android-games#one-step-once): some computers need one change to the system for them, once. Pogue says what it is, and your desktop asks for your password.
 
 ### How do I say it?
 
