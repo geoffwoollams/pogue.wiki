@@ -30,6 +30,16 @@ This is done once for each computer. If it has a firewall, let TCP port 47640 an
 
 **At the computer itself**: choose **For the owner…** on the locked screen, enter your code, and give time in **Settings**, **Advanced**.
 
+## Updates
+
+A computer in arcade mode never looks for updates by itself. Pogue Arcade looks for them, downloads each file once, and sends it over your network to every computer that needs it. This covers Pogue, wine-pogue, what console games run on, and the list of known games.
+
+- An update is installed only when a computer is free: a visitor's session is never interrupted. The locked screen says so while it is being installed.
+- If a new Pogue doesn't start, the one before it comes back by itself.
+- Afterwards the computer is in arcade mode and locked, as before.
+
+You can still update one computer by itself: choose **For the owner…**, enter your code, and click **Check for updates** in **Settings**, **Updates**. What Android games run on is only updated outside arcade mode, as visitors can't play those.
+
 ## What a visitor sees
 
 - The games, with a clock that counts down. A notice comes over the game 5 minutes and 1 minute before the end.
