@@ -37,6 +37,7 @@ A crash report tells Pogue's developer why one game failed on one computer. Noth
 - **Submit Crash Report** on a crash notice or the "didn't run" window sends that one.
 - **Submit last log** asks first (**Send the last log of …?**), with a box for a few words on what happened, then **Send**.
 - **Settings**, **General**, **Send crash reports to the developer automatically** (also on the first start's page) sends them without asking. It's off unless you turn it on.
+- In [arcade mode](Arcade-mode) reports go to Pogue Manager, and only from there to the developer.
 
 A report holds what you wrote, if anything, and:
 

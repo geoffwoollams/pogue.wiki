@@ -10,7 +10,7 @@ Pogue has three ways to take games somewhere else:
 
 ## .pogue bundles
 
-A `.pogue` file carries games from one computer's Pogue to another's, set up just as they were: their names, icons, covers and banners, options and controller layouts, and for Store apps their saves too. It works for Store apps and for the Windows, Windows 3.x and DOS games you've added in Pogue.
+A `.pogue` file carries games from one computer's Pogue to another's, set up just as they were: their names, icons, covers and banners, options and controller layouts, and for Store apps their saves too. It works for Store apps and for the Windows, Windows 3.x and DOS games you've added in Pogue. Console games on a disc or in a file work too, but Pogue 0.8.0 and older can't export those.
 
 ### Exporting
 
@@ -29,6 +29,7 @@ What stays behind:
 
 - everything else in the Wine prefix: registry entries, and saves a Windows game keeps in Documents or AppData rather than in its own folder;
 - the settings Windows 3.x games keep in `C:\WINDOWS`;
+- a console game's saves, and games installed on a console's own disk;
 - whole Windows installs (see [Old Windows](Old-Windows)), which a bundle can't carry yet.
 
 ### Importing
@@ -39,7 +40,7 @@ On the other computer, drop the `.pogue` file on Pogue's window, or double-click
 2. Tick **Add launchers to the applications menu** if you'd like them in the menu.
 3. Click **Add … games**.
 
-A game that was installed in Wine (in `C:\Program Files\<game>`) goes back to the same place in Pogue's own prefix. A game in a folder of its own (most DOS and Windows 3.x games) goes into `~/Games/Pogue`. Nothing already there is replaced: a folder that's taken gets a number, and a Store app that's already set up is left out.
+A game that was installed in Wine (in `C:\Program Files\<game>`) goes back to the same place in Pogue's own prefix. A game in a folder of its own (most DOS and Windows 3.x games, and console games) goes into `~/Games/Pogue`. Nothing already there is replaced: a folder that's taken gets a number, and a Store app that's already set up is left out.
 
 ## Export as standalone
 

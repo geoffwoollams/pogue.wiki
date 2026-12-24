@@ -13,18 +13,20 @@ For an internet café, a club or a library, where many people play at one comput
 
 Pogue now starts by itself when you log in to this computer, and shows that it is locked. Under **Games for visitors** in the same place you choose which games they see. A game marked with \* keeps its saves in one place for everybody, so each visitor finds what the one before left.
 
-**Forgotten the code?** Anybody who can use the computer's account can turn arcade mode off in a terminal:
+**Forgotten the code?** Anybody who can use the computer's account can turn arcade mode off in a terminal. That also ends the pairing with Pogue Manager:
 
 ```bash
 ~/.local/share/pogue/bin/pogue --arcade-reset
 ```
 
+If the computer is paired, you can give it a new code from Pogue Manager instead.
+
 ## Giving time
 
-**From the desk**: [Pogue Arcade](https://github.com/geoffwoollams/pogue-arcade) is an app for your own computer. It shows every computer in arcade mode on your network, with the game and the time left, and gives time to one or several at once.
+**From the desk**: [Pogue Manager](https://github.com/geoffwoollams/pogue-manager) is an app for your own computer. It shows every computer in arcade mode on your network, with the game and the time left, and gives time to one or several at once.
 
 1. On the visitors' computer choose **Pair with the control app…** in **Settings**, **Advanced**. It shows a code of eight digits.
-2. In Pogue Arcade choose **Add a station**, pick the computer and type the code.
+2. In Pogue Manager choose **Add a station**, pick the computer and type the code.
 
 This is done once for each computer. If it has a firewall, let TCP port 47640 and mDNS (UDP 5353) in.
 
@@ -32,13 +34,41 @@ This is done once for each computer. If it has a firewall, let TCP port 47640 an
 
 ## Updates
 
-A computer in arcade mode never looks for updates by itself. Pogue Arcade looks for them, downloads each file once, and sends it over your network to every computer that needs it. This covers Pogue, wine-pogue, what console games run on, and the list of known games.
+A computer in arcade mode never looks for updates by itself. Pogue Manager looks for them, downloads each file once, and sends it over your network to every computer that needs it. This covers Pogue, wine-pogue, what console games run on, and the list of known games.
 
 - An update is installed only when a computer is free: a visitor's session is never interrupted. The locked screen says so while it is being installed.
 - If a new Pogue doesn't start, the one before it comes back by itself.
 - Afterwards the computer is in arcade mode and locked, as before.
 
 You can still update one computer by itself: choose **For the owner…**, enter your code, and click **Check for updates** in **Settings**, **Updates**. What Android games run on is only updated outside arcade mode, as visitors can't play those.
+
+## Games and settings from the desk
+
+Pogue Manager can also send games to the computers, choose which ones visitors see, change settings, and give a computer its name and the owner's code.
+
+- Games are sent as `.pogue` files: see [Standalone games and .pogue files](Standalone-games-and-pogue-files). They come while people play, and are set up when the computer is free. Saves in the file are left out.
+- A Windows game or Store app keeps its saves in one place for everybody, so visitors only see it once you choose to show it.
+- The locked screen can have your own texts: a heading, and what is below it when nobody plays, when the time is over, when you locked it, and after a restart. You can also type them in **Settings**, **Advanced**.
+- Only games that came from the desk can be removed from there.
+
+## Setting up new computers
+
+A new computer can get all of this by itself:
+
+1. In Pogue Manager, make a setup file.
+2. Copy it to the new computer with Pogue, and run this as the visitors' user, by hand or in a script:
+
+```bash
+./pogue-x86_64 --arcade-setup setup.json --name "Table 4"
+```
+
+At the next login Pogue opens in arcade mode, joins your desk, and gets what games run on, the games and the settings from there. Until then its screen says which computer it waits for, and shows letters and digits that Pogue Manager shows too.
+
+`--name` is what the computer is called in Pogue Manager. With `--desk` and those letters and digits, a file from another desk is refused. The command ends with 0 when it worked or was done before, 2 when the file or the letters are wrong, 3 when the computer already has another owner, and 4 when it couldn't be saved. Whoever has the setup file can add computers to your desk, so keep it to yourself.
+
+## Crashes
+
+When a game crashes, its report goes to Pogue Manager. Nothing is sent to Pogue's developer from the computer itself: you read the report at the desk, and choose there whether to send it.
 
 ## What a visitor sees
 
@@ -56,4 +86,6 @@ On a normal desktop a visitor can still get to other programs with the keyboard.
 2. Choose **Add it to the login screen…** in **Settings**, **Advanced**. The desktop asks for an administrator's password.
 3. Log out, choose the session **Pogue Arcade** on the login screen, and log in as that user.
 
-There is only Pogue in this session. It needs KWin or Mutter: KDE Plasma brings KWin, and on GNOME you install the package `mutter`. Ctrl+Alt with an F key still leads to Linux's text login, which asks for a name and a password.
+There is only Pogue in this session. It needs KWin or Mutter: KDE Plasma brings KWin, and on GNOME you install the package `mutter`. The keys that lead to other programs (Super, Alt+Tab, Ctrl+Alt with an F key and so on) do nothing there. It works the same whether your desktop uses X11 or Wayland.
+
+To have visitors never see the login screen, turn on automatic login for their account. It should not be an administrator's. [Pogue Manager's page](https://github.com/geoffwoollams/pogue-manager) has more settings that keep visitors in the games, also for a normal desktop.

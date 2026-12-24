@@ -112,4 +112,4 @@ PlayStation, PlayStation 2 and PSP games also have **Save State** and **Load Sta
 
 See [Troubleshooting](Troubleshooting#console-games), or the runner's own: [psx-pogue](https://github.com/geoffwoollams/psx-pogue/wiki/Troubleshooting), [ps2-pogue](https://github.com/geoffwoollams/ps2-pogue/wiki/Troubleshooting), [ps3-pogue](https://github.com/geoffwoollams/ps3-pogue/wiki/Troubleshooting), [ppsspp-pogue](https://github.com/geoffwoollams/ppsspp-pogue/wiki/Troubleshooting).
 
-These games can't be exported as standalone, put in a .pogue bundle or sent to another Pogue. They can only be sent to a player you [invite to play](Playing-together#playing-nearby).
+Games on a disc or in a file can go in a [.pogue bundle](Standalone-games-and-pogue-files), and be sent to a player you [invite to play](Playing-together#playing-nearby). They can't be exported as standalone.

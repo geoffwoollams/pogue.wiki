@@ -67,4 +67,4 @@ Original Xbox games also have **Save State** and **Load State** in the [in-game 
 
 More: [xbox-pogue's troubleshooting](https://github.com/geoffwoollams/xbox-pogue/wiki/Troubleshooting) and [xenia-pogue's](https://github.com/geoffwoollams/xenia-pogue/wiki/Troubleshooting).
 
-These games can't be exported as standalone, put in a .pogue bundle or sent to another Pogue. They can only be sent to a player you [invite to play](Playing-together#playing-nearby).
+Games on a disc or in a file can go in a [.pogue bundle](Standalone-games-and-pogue-files), and be sent to a player you [invite to play](Playing-together#playing-nearby). They can't be exported as standalone.
