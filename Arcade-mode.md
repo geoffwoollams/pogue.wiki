@@ -55,6 +55,8 @@ Pogue Manager can also send games to the computers, choose which ones visitors s
 
 **What games run on comes from the desk too**, so that it is downloaded only once: Microsoft's runtimes and frameworks, fonts, pictures, and the parts of console runners. The computer itself downloads none of it. If a game needs a file that isn't there yet, the visitor sees "Getting a file from the desk…" while it comes. When Pogue Manager doesn't answer, such a game can't start. If you prefer that the computer then downloads the file itself, turn on **Download a missing file here when the control app doesn't answer** in **Settings**, **Advanced**. OpenH264, a video decoder that a few games need, always comes from its maker, Cisco.
 
+**Files of the console itself.** PlayStation 2 games need the BIOS of a console, which only you can bring. Pogue Manager can send yours to your computers. Each checks it as if you had dropped it on Pogue, tells you at the desk what it recognised, and keeps a copy that games can't change. A newer version of the PlayStation 3's own software than Sony's server has can be sent the same way.
+
 **What can be sent.** Every game that can go in a `.pogue` file, and whole installations of old Windows as well. Such a Windows goes as it is, with everything that was ever done in it, so look through it before you send it.
 
 **Getting the games ready.** After an update of wine-pogue, and when new games have come, the computer prepares each Windows game and Store app while nobody has a session. The locked screen shows how far it is. If you give time meanwhile, it finishes the game it is at and goes on when the computer is free again. So visitors don't wait for Wine to update itself. The first time takes about half a minute for each game.
