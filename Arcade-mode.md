@@ -51,6 +51,11 @@ Pogue Manager can also send games to the computers, choose which ones visitors s
 - The locked screen always shows the computer's name in the corner: the one you gave it, or else the name it has on the network. You can change it in Pogue Manager, or here in **Settings**, **Advanced**.
 - While Pogue Manager's web page is on, there is a QR code beside the name. Scan it with your phone to open this computer in Pogue Manager. A visitor who scans it only gets to the sign-in.
 - Only games that came from the desk can be removed from there.
+- Each Windows game and Store app from the desk gets a Wine prefix of its own here, so that one can't disturb another.
+
+**Getting the games ready.** After an update of wine-pogue, and when new games have come, the computer prepares each Windows game and Store app while nobody has a session. The locked screen shows how far it is. If you give time meanwhile, it finishes the game it is at and goes on when the computer is free again. So visitors don't wait for Wine to update itself. The first time takes about half a minute for each game.
+
+**For whole copies, turn on "Each app gets its own prefix"** (**Settings**, **Advanced**) in the Pogue on the desk's computer before you add Windows games there. Such a game goes to the computers with everything its installer did. One that shares a prefix goes with its own folder only: what its installer put elsewhere stays behind, and the game may not start. The setting doesn't change games that are there already: install those again. Your saves, names, sign-ins and folders are left out of the copy.
 
 ## Setting up new computers
 
