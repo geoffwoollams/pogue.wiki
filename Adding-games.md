@@ -73,6 +73,8 @@ Some useful details:
 
 Each Windows game has options in its sidebar: **Windows version:** for games that refuse to start on a newer Windows, **256-colour screen** for Windows 95-era games with wrong colours, **Program to start:** to start a launcher or another program in its folder instead, **Arguments:**, **Mouse pointer:**, **Choose icon…**, the frame rate counter, MangoHud, GameMode and environment variables.
 
+**Title bar:** says where a Windows game has Pogue's title bar: **Everywhere**, **Only in windows**, **Only over full screen games** or **Off**. Over a full screen game, rest the pointer at the top edge, then move it onto the small tab that appears. Pogue 0.8.0 and older don't have this.
+
 ## Install discs and disc images
 
 Drop a disc image: `.iso`, `.cue`/`.bin`, `.mdf`/`.mds`, `.ccd`/`.img`, `.nrg` or `.udf`. Pogue reads it itself (no extra tools needed) and shows **Install from …** with what it found:

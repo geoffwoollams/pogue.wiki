@@ -118,7 +118,7 @@ It is not told what visitors type, nor any files, addresses or codes. Saves go t
 - First **Getting ready…**, while Pogue makes the computer ready for them. Their time begins when that is done, and when the question for their name is answered.
 - The games, with a clock that counts down, or **Unlimited** if you gave time without a limit. A notice comes over the game 5 minutes and 1 minute before the end, and tells them to save.
 - When the time is over, the game is paused and the screen locked. With more time, the game goes on where it was.
-- After 10 more minutes the session closes by itself: the game is ended, and what the visitor saved is deleted. Set another number under **When the time is over** in **Settings**, **Advanced**, or from Pogue Manager; 0 means never.
+- After 3 more minutes the session closes by itself: the game is ended, and what the visitor saved is deleted. Set another number under **When the time is over** in **Settings**, **Advanced**, or from Pogue Manager; 0 means never.
 - **What a visitor saves is kept for their session only**, unless you keep them as a customer. It is deleted when you end the session, when it closes by itself, or when you begin a new one. That goes for every game: Windows games, Store apps, DOS, Linux and console games. Each visitor finds a game as you left it, with your saves and settings in it if it has any. Whatever they do in it, your own files and saves stay as they are.
 
 ### Customers who come back
