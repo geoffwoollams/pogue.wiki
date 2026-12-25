@@ -31,7 +31,7 @@ The button with two people in the top bar shows who else on your network has Pog
 
 **Somebody doesn't have the game?** They can download it from you with the invite, along with [everything it runs on](Sending-games-to-another-Pogue#what-goes-along). Pogue lists what comes, and how much it is, before they accept. Your saves are never sent. These can't be sent: games of Steam, Lutris, Heroic and Bottles, Android games, games installed on a console's hard disk, and Linux games of more than one file. Players then need their own copy. Only send games you may give to others.
 
-**When you close the window** while you are visible, Pogue stays there for invites, with an icon beside the clock where the desktop has a place for one. The icon's menu has **Quit**. In **Settings**, **Player profile** you can turn that off (**Keep running when closed**), or be invisible again (**Visible to other players**). **Do not disturb** lets invites wait without a notice.
+**When you close the window**, Pogue [stays there](Getting-started#closing-the-window), with an icon beside the clock where the desktop has a place for one, and invites still reach you. In **Settings**, **Player profile** you can be invisible again (**Visible to other players**). **Do not disturb** lets invites wait without a notice.
 
 ## On the same network
 

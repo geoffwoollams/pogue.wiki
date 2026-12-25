@@ -69,7 +69,7 @@ If you build wine-pogue yourself, start Pogue with `WINE_UWP_DIR` set to your co
 
 ## Updates
 
-On each start Pogue checks for new versions of itself, of wine-pogue and of the other [runners](Runners). Versions after 0.8.0 also look once a day while they stay open, and always ask before they install what they found then.
+On each start Pogue checks for new versions of itself, of wine-pogue and of the other [runners](Runners). Versions after 0.8.0 also look once a day after that: with the window open they ask before they install what they found then, and [with only the icon there](#closing-the-window) they install it by themselves.
 
 - A new wine-pogue downloads in the background while you keep playing, and is put in place once no game is running. A notice at the top shows its progress.
 - A new Pogue downloads, then Pogue restarts into it.
@@ -78,9 +78,25 @@ On each start Pogue checks for new versions of itself, of wine-pogue and of the 
 In **Settings**, **Updates**:
 
 - **Install new versions of Pogue and restart into them**, and **Install wine-pogue updates automatically**: untick either to be asked first.
-- **After wine-pogue is updated, update every game's prefix at once**: otherwise each game's prefix is updated when it next starts, which makes that one start slower.
+- **After wine-pogue is updated, update every game's prefix at once**: otherwise each game's prefix is updated when it next starts, which makes that one start slower. While only Pogue's icon is there, all of them are updated in any case.
 - **Update to pre-releases of Pogue and wine-pogue too**: test versions, newer but less tried.
 - **Check for updates**: looks right away and says what it found, with a button to install a new version.
+
+## Closing the window
+
+Pogue 0.8.0 and older don't have this.
+
+When you close or minimise the window, Pogue stays there without it, with an icon beside the clock, and uses very little memory and no processor time to speak of. Click the icon to have the window back. Its menu has **Quit**.
+
+While only the icon is there and no game runs, Pogue installs updates by itself, without a window and without a sound: wine-pogue, the other runners you have, the games' Wine prefixes, and Pogue itself. When you open the window next, it says what was updated. A game you start goes first. If a new Pogue doesn't start, the one you had stays.
+
+- An update isn't installed by itself if you switched that off in **Settings**, **Updates**. You are asked about it when you open the window.
+- Some desktops have no place for such icons, GNOME for example, unless you add its AppIndicator extension. Pogue stays there all the same and says so once. Start Pogue again to have its window back, or end it with `pogue --quit`.
+- To have Pogue end with its window, untick **Keep running when closed or minimised** in **Settings**, **General**.
+- Nobody on your network sees that Pogue is running, unless you are [visible to other players](Playing-together).
+- The window stays minimised as usual while a game runs, while you are in a lobby, and while something you are filling in is open.
+
+In Steam's Gaming Mode and in [arcade mode](Arcade-mode) Pogue has no icon, and ends when it is closed.
 
 ## Steam Deck and Steam's Gaming Mode
 
