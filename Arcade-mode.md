@@ -153,4 +153,4 @@ On a normal desktop a visitor can still get to other programs with the keyboard.
 
 There is only Pogue in this session. It needs KWin or Mutter: KDE Plasma brings KWin, and on GNOME you install the package `mutter`. The keys that lead to other programs (Super, Alt+Tab, Ctrl+Alt with an F key and so on) do nothing there. It works the same whether your desktop uses X11 or Wayland.
 
-To have visitors never see the login screen, turn on automatic login for their account. It should not be an administrator's. [Pogue Manager's page](https://github.com/geoffwoollams/pogue-manager) has more settings that keep visitors in the games, also for a normal desktop.
+To have visitors never see the login screen, turn on automatic login for their account. It should not be an administrator's. [Pogue Manager's wiki](https://github.com/geoffwoollams/pogue-manager/wiki/Keeping-visitors-in-the-games) has more settings that keep visitors in the games, also for a normal desktop.

@@ -68,7 +68,7 @@ Your gamertag, picture and Minecraft skin are set in **Settings**, **Player prof
 
 Many Store games have no Exit in their menus. Besides the in-game menu's **Quit Game**:
 
-- **Move the mouse to the very top of the screen** (or of the game's window). A title bar slides down with minimise, full screen and close (**✕**) buttons. On a touch screen, swipe down from the top.
+- **Move the mouse to the very top of the screen, then down onto the small tab** that appears there. A title bar slides down with minimise, full screen and close (**✕**) buttons. On a touch screen, touch the top edge and it comes at once.
 - In Pogue, a running game's **Play** button becomes **Stop**. A game that hasn't closed after 10 seconds is ended.
 - **Focus**, beside **Stop**, brings a running game back to the front.
 

@@ -61,7 +61,7 @@ Only Pogue 0.8.0 and older have a choice, of three wine-pogue runners. There, ta
 
 ### How do I quit a game that has no Quit?
 
-Press **View** and **B** together on a controller (or **Shift+Esc**) and choose **Quit Game**, or move the mouse to the very top of the screen and click the **✕** on the title bar that slides down. See [Controllers and the in-game menu](Controllers-and-the-in-game-menu).
+Press **View** and **B** together on a controller (or **Shift+Esc**) and choose **Quit Game**, or move the mouse to the very top of the screen, then down onto the small tab that appears there, and click the **✕** on the title bar that slides down. See [Controllers and the in-game menu](Controllers-and-the-in-game-menu).
 
 ### Can I keep two versions of a game?
 

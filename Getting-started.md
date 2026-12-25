@@ -28,7 +28,7 @@ Pogue installs itself the first time, into `~/.local/share/pogue/bin`, and puts 
 
 First, **Two things worth knowing**, in two short steps:
 
-- **Closing a game**: games fill the whole screen without a title bar. Move the pointer to the very top of the screen and a title bar slides down, with a close button.
+- **Closing a game**: games fill the whole screen without a title bar. Move the pointer to the very top of the screen, then down onto the small tab that appears there: a title bar slides down, with a close button.
 - **The in-game menu**: press **Shift+Esc**, or **View** and **B** together on a controller, to pause the game and open its menu. See [Controllers and the in-game menu](Controllers-and-the-in-game-menu).
 
 Use **Next**, **Back** or **Skip**. With **Don't show this again** ticked (it is at first) you won't see it again; you can bring it back from **Settings**, **About**, **Show the tutorial again**.
