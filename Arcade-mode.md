@@ -111,13 +111,27 @@ A computer in arcade mode tells Pogue Manager what happens there, for its log, w
 - games the owner sends to another Pogue,
 - a visitor's new player name, a game that is paused and goes on, Pogue starting and stopping, a wrong code, and when the owner opens Pogue and leaves it again.
 
-It is not told what visitors type or save, nor any files, addresses or codes. Without arcade mode nothing of this is kept or sent. If you run such a place, let your visitors know.
+It is not told what visitors type, nor any files, addresses or codes. Saves go there only for those you keep as customers. Without arcade mode nothing of this is kept or sent. If you run such a place, let your visitors know.
 
 ## What a visitor sees
 
-- The games, with a clock that counts down. A notice comes over the game 5 minutes and 1 minute before the end.
+- First **Getting ready…**, while Pogue makes the computer ready for them. Their time begins when that is done, and when the question for their name is answered.
+- The games, with a clock that counts down, or **Unlimited** if you gave time without a limit. A notice comes over the game 5 minutes and 1 minute before the end, and tells them to save.
 - When the time is over, the game is paused and the screen locked. With more time, the game goes on where it was.
-- **What a visitor saves is kept for their session only.** It is deleted when you end the session or begin a new one. That goes for every game: Windows games, Store apps, DOS, Linux and console games. Each visitor finds a game as you left it, with your saves and settings in it if it has any. Whatever they do in it, your own files and saves stay as they are.
+- After 10 more minutes the session closes by itself: the game is ended, and what the visitor saved is deleted. Set another number under **When the time is over** in **Settings**, **Advanced**, or from Pogue Manager; 0 means never.
+- **What a visitor saves is kept for their session only**, unless you keep them as a customer. It is deleted when you end the session, when it closes by itself, or when you begin a new one. That goes for every game: Windows games, Store apps, DOS, Linux and console games. Each visitor finds a game as you left it, with your saves and settings in it if it has any. Whatever they do in it, your own files and saves stay as they are.
+
+### Customers who come back
+
+In Pogue Manager you can keep a visitor as a customer, also when their time is over already. Their saves then go to your computer, and are there at every computer in arcade mode that you give them time at.
+
+- They come before the customer's time begins. The locked screen shows how far that is.
+- They are fetched when a game ends, every few minutes while one is played, and at the end of the session. If Pogue Manager is closed then, they wait at that computer, out of the next visitor's reach, and are fetched later.
+- Every kind of game that visitors can play is included. A saved state of a console game counts only where the same version of the emulator is installed; the console's own saves always do.
+- A Windows, Store or Linux game keeps what it had saved itself. Nobody can save for it when the time runs out.
+- A game that isn't on the other computer stays out there, and its saves are kept for the next time.
+- A game's saves can be 1 GB, unless you set more for this customer.
+- The locked screen tells visitors whose time is over that the desk can keep their saves. You can write a text of your own there, or turn it off: **Tell visitors that the desk can keep their saves**.
 
 ### When Windows games can't be shown
 
