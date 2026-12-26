@@ -38,3 +38,4 @@
 **Help**
 - [Troubleshooting](Troubleshooting)
 - [Languages](Languages)
+- [Video credits](Video-credits)
