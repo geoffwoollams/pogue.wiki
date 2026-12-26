@@ -9,7 +9,7 @@
 - **[Classic adventures, Flash and Linux](Adventures-Flash-and-Linux-games)** games.
 - **[Android](Android-games)** games.
 
-Pogue 0.8.0 and older only have the first of these. See [Adding games](Adding-games).
+All but the first need Pogue 0.9.0 or later. See [Adding games](Adding-games).
 
 ### Which games work?
 

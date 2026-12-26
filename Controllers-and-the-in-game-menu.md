@@ -1,6 +1,6 @@
 # Controllers and the in-game menu
 
-Xbox, PlayStation and Switch controllers work everywhere in Pogue and in nearly every kind of game it runs: Store and phone games, Windows games, Windows 3.x and DOS games, Xbox and PlayStation games, even file dialogs. The exception is [Android games](Android-games), where they only work in the in-game menu so far.
+Xbox, PlayStation and Switch controllers work everywhere in Pogue and in nearly every kind of game it runs: Store and phone games, Windows games, Windows 3.x and DOS games, Xbox and PlayStation games, even file dialogs. In [Android games](Android-games) they work in the games that support them.
 
 ## Pogue with a controller (or a keyboard)
 
@@ -44,13 +44,17 @@ A controller that disconnects in the middle of a game opens the menu, with the g
 
 ### In console and Android games
 
-These have **Resume**, **Pause Game**, **Volume**, **Screenshot** and **Quit Game**, and besides them:
+Most have **Resume**, **Pause Game**, **Volume**, **Screenshot** and **Quit Game** (Linux games have no **Volume**), and besides them:
 
 | Games | Also in the menu |
 |---|---|
-| Xbox | **Save State** and **Load State**, ten slots for each game |
-| PlayStation, PlayStation 2 | **Save State** and **Load State**, ten slots for each game, and **Change Disc** for a game on several |
-| Xbox 360, PlayStation 3, Android | no saved states: save in the game itself |
+| Xbox, PSP, NES to Game Boy Advance, Mega Drive, Master System | **Save State** and **Load State** |
+| PlayStation, PlayStation 2, Dreamcast | **Save State**, **Load State** and **Change Disc** |
+| GameCube, Wii | the same, and the Wii controller |
+| Nintendo DS | **Save State**, **Load State**, the screens and the lid |
+| Classic adventures | saving and loading |
+| NES, Super NES, Nintendo 64, Mega Drive, Master System | **Play Together** |
+| Xbox 360, PlayStation 3, Flash, Linux, Android | no saved states: save in the game itself |
 
 The game waits while the menu is open, unless **Pause Game** is Off, but not while it is [played with others](Playing-together), as they don't wait.
 
@@ -74,7 +78,7 @@ Many Store games have no Exit in their menus. Besides the in-game menu's **Quit 
 
 ## Who plays with which controller
 
-In Xbox and PlayStation games every controller, and the keyboard, is player 1's at first. For two or more players on one console, open **Players** in the game's sidebar and choose a player for each controller. It counts for every game of that console, from its next start. Two controllers of the same kind are told apart by a number.
+In console games every controller, and the keyboard, is player 1's at first. For two or more players on one console, open **Players** in the game's sidebar and choose a player for each controller. It counts for every game of that console, from its next start. Two controllers of the same kind are told apart by a number.
 
 On a keyboard, these are the keys of the PlayStation and Xbox games:
 

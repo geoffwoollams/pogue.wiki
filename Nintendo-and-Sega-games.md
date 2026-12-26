@@ -1,48 +1,65 @@
 # Nintendo and Sega games
 
-Pogue 0.8.0 and older don't have this.
+This needs Pogue 0.9.0 or later.
 
-Drop a game on Pogue's window, or a folder with many of them, or use **+ Install**, **A console game: its file, disc image or package…**. Pogue tells the consoles apart by what is in the file, not by its name.
+This page is for the NES, Super NES, Nintendo 64, Game Boy, Game Boy Color, Game Boy Advance, Mega Drive and Master System. These have pages of their own:
 
-| Console | What you can add | The computer needs |
+- [GameCube and Wii games](GameCube-and-Wii-games)
+- [Nintendo DS games](Nintendo-DS-games)
+- [Dreamcast games](Dreamcast-games)
+
+They all run on [retro-pogue](https://github.com/geoffwoollams/retro-pogue/wiki), which Pogue downloads by itself. You need no files from a console.
+
+## Your first game
+
+1. Start Pogue and wait for **Nintendo games** or **Sega games** on the download card, if it is still there.
+2. Drop the game's file on Pogue's window, or use **+ Install**, **A console game: its file, disc image or package…**. A folder full of games works too.
+3. Select the game and click **▶  Play**.
+4. To stop, press **View** and **B** together (or **Shift+Esc**) and choose **Quit Game**.
+
+| Console | Files | The computer needs |
 |---|---|---|
-| GameCube, Wii | `.iso`, `.gcm`, `.rvz`, `.wia`, `.wbfs`, `.ciso`, `.gcz`, `.wad`, `.dol` | a graphics card with Vulkan or OpenGL |
-| Nintendo DS | `.nds` | OpenGL 3.3 |
-| Dreamcast | `.gdi`, `.chd`, `.cue`, `.cdi`, `.m3u` | OpenGL 3.3, or better 4.3 |
+| NES | `.nes` | OpenGL 3.3 |
+| Super NES | `.sfc`, `.smc` | OpenGL 3.3 |
 | Nintendo 64 | `.z64`, `.n64`, `.v64` | Vulkan 1.1 |
-| NES, Super NES | `.nes`, `.sfc`, `.smc` | OpenGL 3.3 |
 | Game Boy, Game Boy Color, Game Boy Advance | `.gb`, `.gbc`, `.gba` | OpenGL 3.3 |
-| Mega Drive, Master System | `.md`, `.gen`, `.bin`, `.sms` | OpenGL 3.3 |
+| Mega Drive | `.md`, `.gen`, `.smd`, `.bin` | OpenGL 3.3 |
+| Master System | `.sms` | OpenGL 3.3 |
 
-- Games of cartridges and of the Nintendo DS can also be in a `.zip` or `.7z` with one game in it.
-- **The game's files stay where they are, and have to stay there.** Pogue never changes them.
-- You need no files from a console. Games of the Famicom Disk System, and the few Dreamcast games that need the console's BIOS, can't be played. Nor can games made for the Nintendo DSi alone, or some Super NES games with a chip of their own in the cartridge.
+A `.zip` or `.7z` with one game in it works too. Keep the files where they are. More ways to add games: [Console games](Console-games).
+
+Games of the Famicom Disk System can't be played in Pogue, nor some Super NES games with a chip of their own in the cartridge.
+
+## Controls
+
+Buttons go by their place on the controller.
+
+| Console | Lowest | Right | Left | Top |
+|---|---|---|---|---|
+| NES, Game Boys | B | A | B | A |
+| Super NES | B | A | Y | X |
+| Nintendo 64 | A | C down | B | C up |
+| Mega Drive | B | C | A | Y |
+| Master System | 1 | 2 | 1 | 2 |
+
+Menu is Start and View is Select. The left stick is the D-pad too, except on the Nintendo 64, where it is the console's stick and the right stick its C buttons. On a keyboard: arrows, Space, C, R and F for the four buttons, Q and E for the shoulders, Enter and Tab for Start and Select.
 
 ## Options
 
-Select the game and open **Options** in its sidebar. They count from the game's next start, and rarer ones are under **More options**. The ones worth knowing:
+| Option | What it does |
+|---|---|
+| **Picture** | **Sharp**, **Smooth**, **Scanlines** like an old television, or **Handheld** like a handheld's screen |
+| **Size** | Even dots, or as large as fits |
+| **Colours** | Game Boy: in the colours a Game Boy Color gives the game, in gray, or in green |
 
-| Option | Consoles | What it does |
-|---|---|---|
-| **Resolution** | GameCube, Wii, Dreamcast, Nintendo DS | Higher is sharper, and more work for the graphics card. **Automatic** suits the display and the graphics card |
-| **Widescreen** | GameCube, Wii, Dreamcast | Fills a wide screen. In GameCube and Dreamcast games some things at the edges may be missing or stretched |
-| **Wii controller** | Wii | What your controller is to the game: a Wii Remote, one with a Nunchuk, a Classic Controller... **Automatic** goes by the game. The in-game menu changes it too |
-| **Real Wii Remotes** | Wii | Looks for them over Bluetooth: press 1 and 2 on them once the game has started |
-| **Screens** | Nintendo DS | One above the other, side by side, one large, or a window on each monitor |
-| **Picture** | all | Smooth or sharp, and **Scanlines** like an old television on some consoles |
-| **Colours** | Game Boy | In the colours a Game Boy Color gives the game, in gray, or in green |
-| **Memory card**, **Memory cards** | GameCube, Dreamcast | The game's own, or one shared by all games |
+## Saving
 
-On the Nintendo DS the pen is the mouse, a touch screen, or a controller's right stick with its right trigger.
+Save in the game as on the console: saves are in `~/.local/share/pogue/cartridge/data/saves/`, a folder for each game. The in-game menu also has ten saved states, so you can save anywhere, even in games that couldn't. A save from another program can be used: close the game and put it in the game's folder there as `game.sav`.
 
-Every setting is on the runners' wikis: [dolphin-pogue](https://github.com/geoffwoollams/dolphin-pogue/wiki/Settings) (GameCube, Wii), [melonds-pogue](https://github.com/geoffwoollams/melonds-pogue/wiki/Settings) (Nintendo DS), [flycast-pogue](https://github.com/geoffwoollams/flycast-pogue/wiki/Settings) (Dreamcast) and [retro-pogue](https://github.com/geoffwoollams/retro-pogue/wiki/Settings) (the others).
+## Two players
 
-## Controllers and players
+For two or more on one console, give each controller a player under **Players**. Players at other computers, and the link cable of the handhelds, are on [Playing together](Playing-together).
 
-Every controller is player 1's at first. For a game where several players share one console, open **Players** in the sidebar and give each controller its player. For players at other computers, see [Playing together](Playing-together).
+## If it doesn't work
 
-## Saves
-
-Each console's saves are in `data/` in its folder: see [Runners](Runners#where-they-are-kept). All of them also have **Save State** and **Load State** in the in-game menu. Save in the game itself too: that is what lasts. [Earlier saves](Saves-and-versions#earlier-saves) has copies to go back to.
-
-**Remove…** takes a game out of the library. Its files stay, and its saves are deleted only if you tick that.
+See [When a game doesn't start](Console-games#when-a-game-doesnt-start) and [retro-pogue's troubleshooting](https://github.com/geoffwoollams/retro-pogue/wiki/Troubleshooting).

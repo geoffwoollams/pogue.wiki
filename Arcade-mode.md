@@ -1,6 +1,6 @@
 # Arcade mode
 
-Pogue 0.8.0 and older don't have this.
+This needs Pogue 0.9.0 or later.
 
 For an internet café, a club or a library, where many people play at one computer. It is locked until you give a visitor time, and locks again when the time is over. A visitor sees the games and nothing else of Pogue.
 

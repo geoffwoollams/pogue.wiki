@@ -4,6 +4,8 @@
 
 For a Store app, the quickest way to its saves is the game itself: select it and click **Saves** in its sidebar, or choose **Open the saves folder** in its game menu. The sidebar also shows how much space its **Saves and settings** take. For other games, **Game files** opens the game's folder.
 
+For console, Linux, Flash and adventure games, the folders are on [Console games](Console-games#saves).
+
 Behind those buttons:
 
 | Kind of game | Where its saves are |
@@ -39,7 +41,7 @@ Use **Uninstall…** on that version's entry. Its saves and settings are only de
 
 Pogue copies a game's saves when it has closed and they have changed. **Earlier saves…** in the sidebar lists the copies of a console game or a Store app, with **Go back to this** beside each. What is there now is copied first, so you can return to it.
 
-Pogue keeps the ten newest copies, the last of each of the 14 newest days and of the 12 newest months you played, and every one you tick **Keep** for. A game's copies take up to 1 GB. Saves of Windows, DOS and Android games aren't copied. Pogue 0.8.0 and older don't have this.
+Pogue keeps the ten newest copies, the last of each of the 14 newest days and of the 12 newest months you played, and every one you tick **Keep** for. A game's copies take up to 1 GB. Saves of Windows, DOS and Android games aren't copied. This needs Pogue 0.9.0 or later.
 
 ## Keeping saves safe
 

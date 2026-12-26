@@ -64,7 +64,7 @@ To turn them off, untick **Send analytics each time Pogue opens**.
 
 ## Console games
 
-Pogue 0.8.0 and older don't have console games.
+This needs Pogue 0.9.0 or later.
 
 ### Computers that don't find each other
 
@@ -101,12 +101,12 @@ The game is made ready for your computer, with a bar that shows how far it is. L
 | "this disc image is encrypted, and its key isn't beside it" | PlayStation 3: put the key beside the image, with the same name, ending in `.dkey` or `.key` |
 | "PlayStation 2 games need the BIOS of a PlayStation 2" | [Add yours](PlayStation-games#the-playstation-2-bios) |
 | "the graphics card can't run it", or "the graphics card or its driver is too old" | Install the newest driver for it. See [what each console needs](Runners#what-the-computer-needs) |
-| "this game needs the console's own BIOS" | Games of the Famicom Disk System, and a few of the Dreamcast, can't be played yet |
+| "this game needs the console's own BIOS" | Games of the Famicom Disk System, and a few of the Dreamcast, can't be played in Pogue |
 | "this computer's Linux is too old to keep such games away from your files" | Flash and Shockwave games need Linux 5.13 or newer |
 | "another … game is running: close it first" | One game of a console runs at a time. **Several players…** is for more players |
 | "player …'s controller isn't plugged in" | Plug it in, or choose another in **Several players…** |
 
-Android games have [a list of their own](Android-games#if-something-goes-wrong).
+More on what to try: [When a game doesn't start](Console-games#when-a-game-doesnt-start). Android games have [a list of their own](Android-games#if-something-goes-wrong).
 
 ## Common fixes
 

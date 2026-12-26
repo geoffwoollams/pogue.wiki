@@ -2,7 +2,7 @@
 
 A runner is the program a game runs on. Pogue has one for each kind of game. It downloads them, keeps them up to date and picks the right one by itself, and all you see is the game.
 
-Pogue 0.8.0 and older only have wine-pogue, for Windows and DOS games. See [Getting started](Getting-started#the-runners) for the three runners they choose from.
+The runners besides wine-pogue need Pogue 0.9.0 or later. Pogue 0.8.0 and older have three wine-pogue runners to choose from: see [Getting started](Getting-started#the-runners).
 
 | Runner | Plays | You bring | Its wiki |
 |---|---|---|---|
@@ -24,7 +24,7 @@ Pogue 0.8.0 and older only have wine-pogue, for Windows and DOS games. See [Gett
 
 ## What the computer needs
 
-They all need 64-bit Linux. Besides that:
+They all need 64-bit Linux on x86-64. Besides that:
 
 | Runner | Needs |
 |---|---|
@@ -42,15 +42,11 @@ They all need 64-bit Linux. Besides that:
 | linux-pogue | glibc 2.35 or newer. Each game may need more |
 | waydroid-pogue | systemd, `newuidmap`, and Linux's binder. See [Android games](Android-games#what-it-needs) |
 
-### ARM64 computers
-
-The runners are made for x86-64 (Intel and AMD: most PCs, and the Steam Deck). Some also have one for ARM64, tried under emulation only and not on a real ARM64 computer, so take those as experimental. Pogue never takes a runner made for the other kind of processor, and says so when there is none for yours.
-
 ## Where they come from
 
 Pogue downloads everything ahead of time, in the background, and checks each file against its SHA-256 before using it. A card at the foot of the library shows how far **Windows games**, **Xbox games**, **PlayStation games**, **Android games** and the others are. You can play and add games meanwhile. If something couldn't be downloaded, **Try again** does it now, and Pogue tries again by itself at its next start.
 
-Updates come the same way. A new version is put in place once no game that uses it is running. **Settings**, **Updates**, **Check for updates** looks for new versions of Pogue and wine-pogue right away.
+Updates come the same way. A new version is put in place once no game that uses it is running. **Settings**, **Updates**, **Check for updates** looks for new versions right away. How to use them in Pogue: [Console games](Console-games).
 
 ## Where they are kept
 
@@ -66,8 +62,8 @@ Updates come the same way. A new version is put in place once no game that uses 
 | scummvm-pogue, ruffle-pogue, linux-pogue | `~/.local/share/pogue/adventure/`, `flash/` and `linux/` |
 | waydroid-pogue | `~/.local/share/pogue/android/`, and Android with its games in `~/.local/share/waydroid-pogue/` |
 
-In a console's folder, `runtime/` is the runner itself and `data/` has your saves. Copy `data/` to keep a backup.
+In a console's folder, `runtime/` is the runner itself and `data/` has your saves. Copy `data/` to keep a backup. Android games' saves are inside Android, in waydroid-pogue's data folder.
 
 ## Without Pogue
 
-Each runner is a program of its own that also works without Pogue: from a terminal, a script or another launcher. Its wiki says how. Downloads are on its releases page once there is a release.
+Each runner is a program of its own that also works without Pogue: from a terminal, a script or another launcher. Its wiki says how. Downloads are on its releases page.

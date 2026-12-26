@@ -17,7 +17,7 @@ There are two ways to add anything:
   - **Old Windows from an image file: a CD (.iso), floppy (.img) or hard disk image…**
   - **Look for games already on this PC**
 
-Pogue 0.8.0 and older don't have the Android and console entries, and word the ones for old Windows a little differently.
+The Android and console entries need Pogue 0.9.0 or later.
 
 You can drop several things at once. Each becomes a game of its own, and anything Pogue needs to ask about is asked one at a time.
 
@@ -109,36 +109,36 @@ Drop a disc image, a game's folder or a package, or a folder with many of them. 
 | Xbox | `.iso`, `.xiso`, `.cci`, `.chd`, or a folder with `default.xbe` | [Xbox games](Xbox-games) |
 | Xbox 360 | `.iso`, a folder with `default.xex`, or a Games on Demand or Xbox Live Arcade package | [Xbox games](Xbox-games) |
 | PlayStation | `.cue` with its `.bin` files, `.bin`, `.img`, `.chd`, `.pbp` | [PlayStation games](PlayStation-games) |
-| PlayStation 2 | `.iso`, `.chd`, `.cso`, `.zso`. **These need [a BIOS](PlayStation-games#the-playstation-2-bios), which you bring** | [PlayStation games](PlayStation-games) |
+| PlayStation 2 | `.iso`, `.chd`, `.cso`, `.zso`, `.cue` with `.bin`, `.img`, `.mdf`. **These need [a BIOS](PlayStation-games#the-playstation-2-bios), which you bring** | [PlayStation games](PlayStation-games) |
 | PlayStation 3 | a disc's folder, `.iso`, `.pkg` | [PlayStation games](PlayStation-games) |
-| PSP | `.iso`, `.cso`, `.chd`, `.pbp`, or a folder with an `EBOOT.PBP` | [PlayStation games](PlayStation-games) |
-| GameCube, Wii | `.iso`, `.gcm`, `.rvz`, `.wia`, `.wbfs`, `.ciso`, `.gcz`, `.wad`, `.dol` | [Nintendo and Sega games](Nintendo-and-Sega-games) |
-| Nintendo DS | `.nds`, or a `.zip` or `.7z` with one in it | [Nintendo and Sega games](Nintendo-and-Sega-games) |
-| Dreamcast | `.gdi`, `.chd`, `.cue`, `.cdi`, `.m3u` | [Nintendo and Sega games](Nintendo-and-Sega-games) |
-| Older consoles | `.nes`, `.sfc`, `.smc`, `.z64`, `.n64`, `.v64`, `.gb`, `.gbc`, `.gba`, `.md`, `.gen`, `.bin`, `.sms`, or a `.zip` or `.7z` with one in it | [Nintendo and Sega games](Nintendo-and-Sega-games) |
+| PSP | `.iso`, `.cso`, `.chd`, `.pbp`, or a folder with an `EBOOT.PBP` | [PSP games](PSP-games) |
+| GameCube, Wii | `.iso`, `.gcm`, `.rvz`, `.wia`, `.wbfs`, `.ciso`, `.gcz`, `.wad` | [GameCube and Wii games](GameCube-and-Wii-games) |
+| Nintendo DS | `.nds`, or a `.zip` or `.7z` with one in it | [Nintendo DS games](Nintendo-DS-games) |
+| Dreamcast | `.gdi`, `.chd`, `.cue`, `.cdi`, `.m3u` | [Dreamcast games](Dreamcast-games) |
+| Older consoles | `.nes`, `.sfc`, `.smc`, `.z64`, `.n64`, `.v64`, `.gb`, `.gbc`, `.gba`, `.md`, `.gen`, `.smd`, `.bin`, `.sms`, or a `.zip` or `.7z` with one in it | [Nintendo and Sega games](Nintendo-and-Sega-games) |
 
-Drop all the discs of a game on several, and they become one game in the library.
+Drop all the discs of a game on several, and they become one game in the library. All about console games: [Console games](Console-games).
 
-Pogue 0.8.0 and older don't have this.
+This needs Pogue 0.9.0 or later.
 
 ## Classic adventures, Flash and Linux games
 
-Drop an adventure's folder, a `.swf` or `.dcr` file, or an AppImage, a program or the folder of a Linux game. See [Adventures, Flash and Linux games](Adventures-Flash-and-Linux-games). Pogue 0.8.0 and older don't have this.
+Drop an [adventure's](Classic-adventures) folder, a [`.swf` or `.dcr` file](Flash-and-Shockwave-games), or an AppImage, a program or the folder of a [Linux game](Linux-games). This needs Pogue 0.9.0 or later.
 
 ## Folders with games
 
-In **Settings**, **Library** you can choose folders that Pogue looks through when it starts and while it is open, also on a USB disk or a network share.
+In **Settings**, **Library** you can choose [folders](Folders-with-games) that Pogue looks through when it starts and while it is open, also on a USB disk or a network share.
 
 - **Console games are added by themselves** and stay where they are.
 - Packages, installers and PC games are listed, for you to install.
 - When a folder is away, its games are greyed until it is back. None is lost.
 - A game you removed isn't added again until you say so.
 
-Pogue 0.8.0 and older don't have this.
+This needs Pogue 0.9.0 or later.
 
 ## Android games
 
-Drop an `.apk`, `.xapk`, `.apks` or `.apkm`. See [Android games](Android-games). Pogue 0.8.0 and older don't have this.
+Drop an `.apk`, `.xapk`, `.apks` or `.apkm`. See [Android games](Android-games). This needs Pogue 0.9.0 or later.
 
 ## Games already on this PC
 

@@ -1,6 +1,6 @@
 # Playing together
 
-Pogue 0.8.0 and older don't have this for console games. Their DOS games can already play over a network: see [DOS games](DOS-games#network-play-ipx).
+For console games, this needs Pogue 0.9.0 or later. DOS games can already play over a network with Pogue 0.8.0: see [DOS games](DOS-games#network-play-ipx).
 
 Console games that could link several consoles can do it here too: between computers, between players at one computer, or both at once. It is on from the start. **The game needs a mode of its own for it**, and that is where you meet:
 
@@ -15,6 +15,9 @@ Console games that could link several consoles can do it here too: between compu
 | Dreamcast | network, over the broadband adapter. Few games have one | as many as the game allows |
 | Game Boy, Game Boy Color, Game Boy Advance | link cable | two, or up to four with some Game Boy Advance games |
 | NES, Super NES, Nintendo 64, Mega Drive, Master System | [one console for everybody](#one-console-for-everybody) | as many as the console has controllers |
+| Classic adventures | a network game. Only Moonbase Commander and Backyard Football 2002 have one | as the game allows |
+
+Flash games have no network; two can share one computer in games with keys for two, under **Players**. Linux games use their own menus for playing together.
 
 Everyone needs their own copy of the game, in the same edition and with the same updates. The old online services (Xbox Live, PlayStation Network) aren't part of this.
 
@@ -220,3 +223,5 @@ sudo firewall-cmd --reload
 - [flycast-pogue](https://github.com/geoffwoollams/flycast-pogue/wiki/Playing-together) (Dreamcast)
 - [retro-pogue](https://github.com/geoffwoollams/retro-pogue/wiki/Playing-together) (older consoles)
 - [scummvm-pogue](https://github.com/geoffwoollams/scummvm-pogue/wiki/Playing-together) (adventures)
+- [ruffle-pogue](https://github.com/geoffwoollams/ruffle-pogue/wiki/Playing-together) (Flash)
+- [linux-pogue](https://github.com/geoffwoollams/linux-pogue/wiki/Playing-together) (Linux)

@@ -15,7 +15,7 @@ Pogue is a game launcher for Linux, with games of many kinds in one library:
 
 What each kind of game [runs on](Runners) is downloaded and kept up to date for you. You bring the games.
 
-Pogue 0.8.0 and older only have the Windows games and those of other launchers.
+Console, Android, Linux, Flash and adventure games need Pogue 0.9.0 or later.
 
 Pogue is one file with no installer, works with a mouse, a keyboard or a controller, and is at home on a Steam Deck.
 
@@ -37,12 +37,20 @@ Download it from the [releases](https://github.com/geoffwoollams/pogue/releases)
 - [Saves and versions](Saves-and-versions)
 - [Minecraft Bedrock](Minecraft-Bedrock)
 
-## Consoles and Android
+## Consoles, Linux and Android
 
+- [Console games](Console-games): adding, playing, saves, removing, and what to do when a game doesn't start
+- [Folders with games](Folders-with-games): games that appear by themselves
 - [Xbox games](Xbox-games): the original Xbox and Xbox 360
-- [PlayStation games](PlayStation-games): PlayStation, PlayStation 2, PlayStation 3 and PSP
-- [Nintendo and Sega games](Nintendo-and-Sega-games)
-- [Adventures, Flash and Linux games](Adventures-Flash-and-Linux-games)
+- [PlayStation games](PlayStation-games): PlayStation, PlayStation 2 and PlayStation 3
+- [PSP games](PSP-games)
+- [GameCube and Wii games](GameCube-and-Wii-games)
+- [Nintendo DS games](Nintendo-DS-games)
+- [Nintendo and Sega games](Nintendo-and-Sega-games): NES, Super NES, Nintendo 64, Game Boy, Mega Drive, Master System
+- [Dreamcast games](Dreamcast-games)
+- [Classic adventures](Classic-adventures)
+- [Flash and Shockwave games](Flash-and-Shockwave-games)
+- [Linux games](Linux-games)
 - [Android games](Android-games)
 
 ## Old Windows

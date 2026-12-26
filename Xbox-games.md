@@ -1,8 +1,19 @@
 # Xbox games
 
-Pogue 0.8.0 and older don't have this.
+This needs Pogue 0.9.0 or later.
 
 Pogue plays games for the original Xbox and the Xbox 360. Both need a graphics card with Vulkan, and nothing from a console: no BIOS and no system files.
+
+What plays them, [xbox-pogue](https://github.com/geoffwoollams/xbox-pogue/wiki) and [xenia-pogue](https://github.com/geoffwoollams/xenia-pogue/wiki), is downloaded by Pogue itself.
+
+## Your first game
+
+1. Start Pogue and wait for **Xbox games** on the download card, if it is still there.
+2. Drop the game on Pogue's window, or use **+ Install**.
+3. Select it and click **▶  Play**.
+4. To stop, press **View** and **B** together (or **Shift+Esc**) and choose **Quit Game**.
+
+Everything that is the same for all consoles is on [Console games](Console-games).
 
 ## Adding a game
 
@@ -19,7 +30,7 @@ Drop it on Pogue's window: a disc image, a game's folder, or a folder with many 
 - Pogue tells the two consoles apart by what is on the disc, not by the file's name, so a folder can have games for both.
 - **The game's files stay where they are, and have to stay there.** Pogue never changes them.
 - Xbox 360 packages often have no extension, and a folder beside them that ends in `.data`. Keep the two together, and drop the file.
-- **Games on several discs** (Xbox 360): drop all of them, together or one by one. They become one game in the library, and the disc changes by itself when the game asks for it.
+- **Games on several discs** (Xbox 360): drop all of them, together or one by one. They become one game in the library, and the disc changes by itself when the game asks for it. If it asks for one you haven't added, Pogue says so: drop it on Pogue.
 
 ## Options
 
@@ -40,7 +51,7 @@ Select the game and open **Options** in its sidebar. They count from the game's 
 
 Some games have patches made by their players: more frames a second, a wide picture, no motion blur. Those that fit your edition of the game are listed below its options. All are off until you tick them, and a patch can have side effects, so turn it off again if the game misbehaves.
 
-For the original Xbox you can add patches and cheats of your own, in `~/.local/share/pogue/xbox/data/patches/`. The [xbox-pogue wiki](https://github.com/geoffwoollams/xbox-pogue/wiki/Settings) says which files go where.
+For the original Xbox you can add patches and cheats of your own, in `~/.local/share/pogue/xbox/data/patches/`. The [xbox-pogue wiki](https://github.com/geoffwoollams/xbox-pogue/wiki/Settings) says how.
 
 ## Controllers and players
 

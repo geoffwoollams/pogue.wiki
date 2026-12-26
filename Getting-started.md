@@ -2,7 +2,7 @@
 
 ## What you need
 
-- A 64-bit Linux computer: x86-64 (Intel and AMD, which is most PCs), or [ARM64](Runners#arm64-computers), which Pogue 0.8.0 and older don't have. Pogue itself runs on almost any distribution; what the games run on needs glibc 2.35 or newer (Ubuntu 22.04, Linux Mint 21, Debian 12, Fedora 36 or anything newer).
+- A 64-bit Linux computer on x86-64 (Intel and AMD, which is most PCs, and the Steam Deck). Pogue itself runs on almost any distribution; what the games run on needs glibc 2.35 or newer (Ubuntu 22.04, Linux Mint 21, Debian 12, Fedora 36 or anything newer).
 - A graphics card with a Vulkan driver (recent Mesa, or NVIDIA's driver).
 - Python 3, which nearly every distribution has already.
 - On a Wayland desktop, Xwayland (games draw through X11). Pogue tells you if it's missing.
@@ -11,7 +11,7 @@ Nothing needs root, and there's nothing to install from your package manager. An
 
 ## Download and start Pogue
 
-1. Download **`pogue-x86_64`** from the [releases page](https://github.com/geoffwoollams/pogue/releases). On an ARM64 computer (`uname -m` says `aarch64`), take **`pogue-aarch64`** if the release has it.
+1. Download **`pogue-x86_64`** from the [releases page](https://github.com/geoffwoollams/pogue/releases).
 2. Make it executable: in most file managers, right-click it, open **Properties** and tick "Allow executing file as program" (or similar). Or in a terminal:
 
    ```bash
@@ -53,7 +53,7 @@ Click **Start**. Everything here can be changed later in **Settings**.
 
 Once wine-pogue is in place, Pogue prepares everything games need, in the background: its Wine prefixes, the Microsoft frameworks Store apps use, the Windows 3.x runtimes, wine-pogue's DOSBox-X for DOS games, a newer Electron when there is one (it shows the web pages in games), and a few other pieces. Each download is checked before it's used. You can add games meanwhile; they start once setup has finished.
 
-Versions after 0.8.0 also download what console, Android, Flash and Linux games run on. A card at the foot of the library shows how far each kind is, and goes once everything is there. You can fold it to a small button. If it says **Needs a file from you**, that is the [PlayStation 2 BIOS](PlayStation-games#the-playstation-2-bios), which only PlayStation 2 games need.
+Pogue also downloads what console, Android, Flash and Linux games run on (this needs Pogue 0.9.0 or later). A card at the foot of the library shows how far each kind is, and goes once everything is there. You can fold it to a small button. If it says **Needs a file from you**, that is the [PlayStation 2 BIOS](PlayStation-games#the-playstation-2-bios), which only PlayStation 2 games need.
 
 ## The runners
 
@@ -84,7 +84,7 @@ In **Settings**, **Updates**:
 
 ## Closing the window
 
-Pogue 0.8.0 and older don't have this.
+This needs Pogue 0.9.0 or later.
 
 When you close or minimise the window, Pogue stays there without it, with an icon beside the clock, and uses very little memory and no processor time to speak of. Click the icon to have the window back. Its menu has **Quit**.
 

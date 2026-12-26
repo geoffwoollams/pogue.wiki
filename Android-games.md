@@ -1,10 +1,18 @@
 # Android games
 
-Pogue 0.8.0 and older don't have this.
+This needs Pogue 0.9.0 or later.
 
-Android games run on a small Android 13 of their own. You only see the game: Android starts with it, shows nothing of itself, and stops when the game ends.
+Android games run on a small Android 13 of their own, [waydroid-pogue](https://github.com/geoffwoollams/waydroid-pogue/wiki). You only see the game: Android starts with it, shows nothing of itself, and stops when the game ends.
 
-**Controllers only work in the in-game menu so far.** The games themselves are played with the mouse, the keyboard or a touch screen.
+Games are played with the mouse, the keyboard or a touch screen, and with a controller in games that support one.
+
+## Your first game
+
+1. Start Pogue and wait for **Android games** on the download card, if it is still there.
+2. Drop the game's file (`.apk`, `.xapk`, `.apks` or `.apkm`) on Pogue's window.
+3. If Pogue shows **One more step for Android games**, click **Continue** and type your password in your desktop's window.
+4. Wait for the game to be installed, select it and click **▶  Play**.
+5. To stop, move the mouse to the top of the screen and close the game, or open the in-game menu and quit.
 
 ## Adding a game
 
@@ -12,7 +20,9 @@ You bring the game's file. Drop it on Pogue's window, or use **+ Install**, **An
 
 An `.apk` that is only a part of a game can't be installed by itself. Pogue says so: use the game's `.xapk`, `.apks` or `.apkm`, which has all the parts.
 
-Android and what goes with it are downloaded ahead of time, and take about 2 GB on the disk.
+Android and what goes with it are downloaded ahead of time, and take about 2 GB on the disk. If you add a game before that, Pogue asks in **Your first Android game**, with how much there is to download: click **Download and install**.
+
+Android games are installed, so Pogue doesn't need your file any more afterwards. In [Folders with games](Folders-with-games) they are listed for you to install.
 
 ### One step, once
 
@@ -20,7 +30,8 @@ Some computers need a change that only an administrator can make. Pogue then sho
 
 ## What it needs
 
-- **A Wayland or X11 desktop.** On X11 with NVIDIA's own driver, games are slower, as Android then draws with the processor.
+- **A Wayland or X11 desktop.**
+- **A graphics card**: AMD, Intel or NVIDIA. For NVIDIA's cards: GeForce GTX 900 or newer, with NVIDIA's driver 535 or newer.
 - **`newuidmap`.** If it is missing, Pogue says how to install it:
 
   | Distribution | Command |
@@ -38,7 +49,7 @@ Most games are made for ARM processors. On an Intel or AMD computer Pogue adds t
 
 - One Android game runs at a time.
 - In full screen, move the mouse to the top of the screen for the game's title bar, with its close button.
-- **View** and **B**, or **Shift+Esc**, open the [in-game menu](Controllers-and-the-in-game-menu#the-in-game-menu).
+- **View** and **B**, or **Shift+Esc**, or the menu button in the title bar, open the [in-game menu](Controllers-and-the-in-game-menu#in-console-and-android-games): pause, volume, screenshot and quit.
 
 **Options** in the sidebar:
 
@@ -46,6 +57,14 @@ Most games are made for ARM processors. On an Intel or AMD computer Pogue adds t
 |---|---|
 | **Start in a window** | Instead of full screen |
 | **Block internet** | The game starts without any network: no ads, no online play and nothing sent |
+
+## Saves
+
+A game's saves stay inside Android. Pogue doesn't copy them, so they aren't among its earlier saves.
+
+## Updating a game
+
+Drop the newer version's file on Pogue, and it is installed over the old one, saves kept. An older version can't be put over a newer one.
 
 ## Removing a game
 
@@ -60,6 +79,7 @@ Most games are made for ARM processors. On an Intel or AMD computer Pogue adds t
 | "it isn't made for this kind of processor" | Look for another edition of the game |
 | "it needs a newer Android than Android 13" | An older version of the game may work |
 | "only one Android game can run at a time" | Close the other one |
+| "it crashed" | Try again. Not every game runs |
 
 More: [waydroid-pogue's troubleshooting](https://github.com/geoffwoollams/waydroid-pogue/wiki/Troubleshooting).
 

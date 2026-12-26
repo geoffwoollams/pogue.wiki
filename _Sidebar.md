@@ -15,11 +15,19 @@
 - [Minecraft Bedrock](Minecraft-Bedrock)
 
 **Consoles and more**
+- [Console games](Console-games)
+- [Folders with games](Folders-with-games)
 - [Xbox games](Xbox-games)
 - [PlayStation games](PlayStation-games)
+- [PSP games](PSP-games)
+- [GameCube and Wii games](GameCube-and-Wii-games)
+- [Nintendo DS games](Nintendo-DS-games)
 - [Nintendo and Sega games](Nintendo-and-Sega-games)
+- [Dreamcast games](Dreamcast-games)
+- [Classic adventures](Classic-adventures)
+- [Flash and Shockwave games](Flash-and-Shockwave-games)
+- [Linux games](Linux-games)
 - [Android games](Android-games)
-- [Adventures, Flash and Linux games](Adventures-Flash-and-Linux-games)
 
 **Old Windows**
 - [Old Windows](Old-Windows)

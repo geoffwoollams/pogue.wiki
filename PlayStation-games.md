@@ -1,8 +1,8 @@
 # PlayStation games
 
-Pogue 0.8.0 and older don't have this.
+This needs Pogue 0.9.0 or later.
 
-Pogue plays games for the PlayStation, PlayStation 2, PlayStation 3 and PSP.
+Pogue plays games for the PlayStation, PlayStation 2, PlayStation 3 and [PSP](PSP-games). What plays them is downloaded by Pogue itself.
 
 | Console | You bring | The computer needs |
 |---|---|---|
@@ -10,6 +10,15 @@ Pogue plays games for the PlayStation, PlayStation 2, PlayStation 3 and PSP.
 | PlayStation 2 | the game, and [the BIOS of a PlayStation 2](#the-playstation-2-bios) | Vulkan 1.1 or OpenGL 3.3 |
 | PlayStation 3 | the game | Vulkan 1.2 or OpenGL 4.3, and a processor with about six fast cores |
 | PSP | the game | OpenGL 3.3, which nearly any computer has |
+
+## Your first game
+
+1. Start Pogue and wait for **PlayStation games** on the download card, if it is still there. For the PlayStation 2, add [your BIOS](#the-playstation-2-bios) too.
+2. Drop the game on Pogue's window, or use **+ Install**.
+3. Select it and click **▶  Play**.
+4. To stop, press **View** and **B** together (or **Shift+Esc**) and choose **Quit Game**.
+
+Everything that is the same for all consoles is on [Console games](Console-games).
 
 ## Adding a game
 
@@ -21,7 +30,7 @@ Drop it on Pogue's window: a disc image, a game's folder, or a folder with many 
 | Console | What you can add |
 |---|---|
 | PlayStation | `.cue` with its `.bin` files, `.bin`, `.img`, `.chd`, `.pbp` |
-| PlayStation 2 | `.iso`, `.chd`, `.cso`, `.zso` |
+| PlayStation 2 | `.iso`, `.chd`, `.cso`, `.zso`, `.cue` with `.bin`, `.img`, `.mdf` |
 | PlayStation 3 | a disc's folder (with `PS3_GAME` in it), a decrypted `.iso`, an encrypted one with its key beside it, or a `.pkg` |
 | PSP | `.iso`, `.cso`, `.chd`, `.pbp`, or a folder with an `EBOOT.PBP` |
 
@@ -38,15 +47,15 @@ PlayStation 2 games need the console's BIOS, a file of about 4 MB that has to co
 1. Drop the file on Pogue's window, or the folder it is in.
 2. Pogue checks it and makes a copy of its own. Your file stays as it is.
 
-Pogue also looks beside the first game you add, and in your Downloads folder. Until there is one, the download card says **Needs a file from you**, and **Play** asks for it.
+Pogue also looks beside the first game you add, and in your Downloads folder. Until there is one, the download card says **Needs a file from you**, and **Play** asks for it, with **Choose the file…** and **Choose its folder…**.
 
-One BIOS is enough for every game. If you have several, add them all, and each game gets the one from its own part of the world. **Settings**, **Consoles** lists them, with **Add a BIOS…** and **Remove**.
+One BIOS is enough for every game. If you have several, add them all, and each game gets the one from its own part of the world. **Settings**, **Consoles** lists them, with **Add a BIOS…** and **Remove**, which deletes Pogue's copy and leaves your file.
 
 ## PlayStation 3
 
 ### The console's own software
 
-Games need the software of the console itself. Pogue downloads it from Sony's server and installs it, so there is nothing for you to do.
+Games need the software of the console itself. Pogue downloads it from Sony's server and installs it, so there is nothing for you to do. If a game says it needs newer software than that, and you have a newer `PS3UPDAT.PUP` from Sony, drop it on Pogue.
 
 ### The first start takes minutes
 
@@ -95,6 +104,8 @@ Every controller is player 1's at first. For a game where several players share 
 
 To link consoles over a link cable or LAN, at one computer or several, see [Playing together](Playing-together).
 
+A controller's buttons are where the console's are. The keys of the keyboard are on [Controllers](Controllers-and-the-in-game-menu#who-plays-with-which-controller).
+
 ## Saves
 
 | Console | Where they are |
@@ -104,7 +115,7 @@ To link consoles over a link cable or LAN, at one computer or several, see [Play
 | PlayStation 3 | the console's hard disk, `~/.local/share/pogue/ps3/data/rpcs3/dev_hdd0/` |
 | PSP | `~/.local/share/pogue/psp/data/memstick/PSP/SAVEDATA/`, saved states in `states/` in `data` |
 
-PlayStation, PlayStation 2 and PSP games also have **Save State** and **Load State** in the in-game menu. Save in the game itself too: that is what lasts.
+PlayStation, PlayStation 2 and PSP games also have **Save State** and **Load State** in the in-game menu. PlayStation 3 games don't. Save in the game itself too: that is what lasts.
 
 **Remove…** takes a game out of the library. Its files stay, and its saves are deleted only if you tick that.
 
