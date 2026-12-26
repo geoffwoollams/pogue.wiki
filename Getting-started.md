@@ -86,15 +86,15 @@ In **Settings**, **Updates**:
 
 This needs Pogue 0.9.0 or later.
 
-When you close or minimise the window, Pogue stays there without it, with an icon beside the clock, and uses very little memory and no processor time to speak of. Click the icon to have the window back. Its menu has **Quit**.
+When you close the window, Pogue stays there without it, with an icon beside the clock, and uses very little memory and no processor time to speak of. Click the icon to have the window back. Its menu has **Quit**.
 
 While only the icon is there and no game runs, Pogue installs updates by itself, without a window and without a sound: wine-pogue, the other runners you have, the games' Wine prefixes, and Pogue itself. When you open the window next, it says what was updated. A game you start goes first. If a new Pogue doesn't start, the one you had stays.
 
 - An update isn't installed by itself if you switched that off in **Settings**, **Updates**. You are asked about it when you open the window.
 - Some desktops have no place for such icons, GNOME for example, unless you add its AppIndicator extension. Pogue stays there all the same and says so once. Start Pogue again to have its window back, or end it with `pogue --quit`.
-- To have Pogue end with its window, untick **Keep running when closed or minimised** in **Settings**, **General**.
+- To have Pogue end with its window, untick **Keep running when closed** in **Settings**, **General**.
 - Nobody on your network sees that Pogue is running, unless you are [visible to other players](Playing-together).
-- The window stays minimised as usual while a game runs, while you are in a lobby, and while something you are filling in is open.
+- Minimising the window keeps it on the taskbar, as with any program. (In 0.9.0 that closed it, too.)
 
 In Steam's Gaming Mode and in [arcade mode](Arcade-mode) Pogue has no icon, and ends when it is closed.
 
