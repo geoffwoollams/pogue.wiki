@@ -1,6 +1,6 @@
 # Old Windows
 
-Pogue can add a whole old Windows to your library and start it like a game: a PC of its time, in DOSBox-X, inside Pogue's window with its title bar and in-game menu. Install it from its setup floppies or CD, or add one you already have installed.
+Pogue can add a whole old Windows to your library and start it like a game: a PC of its time, in DOSBox-X, inside Pogue's window with its title bar and in-game menu. Install it from its setup floppies or CD (Windows NT: from its CD), or add one you already have installed.
 
 Windows 1.0 to ME and Windows NT 3.1 to 4.0 are supported. Each family has its own page with what setup asks and what to expect:
 
